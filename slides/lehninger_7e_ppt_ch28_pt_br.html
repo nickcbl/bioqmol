@@ -6,26 +6,27 @@
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.11.9">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.9.37">
 
+  <meta name="dcterms.date" content="2026-01-12">
   <title>Bioquímica e Biologia Molecular – Regulação da Expressão Gênica</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
   <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
+    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: 1.5em;}
-    div.column{flex: auto;}
-    @media screen {
-    div.columns{gap: min(4vw, 1.5em);}
-    div.column{overflow-x: auto;}
-    }
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -34,7 +35,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-9c4808896162db443cf5ae3106bdcd49.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-e8e0b22f51205c407d61f0649a9ac00d.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -137,502 +138,1115 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">27/11/2026</p>
-</section>
-<section id="slide-1" class="title-slide slide level1 center">
-<h1>Slide 1:</h1>
-<p>28 | Regulação da Expressão Gênica © 2017 W. H. Freeman and Company</p>
-</section>
-
-<section id="slide-2" class="title-slide slide level1 center">
-<h1>Slide 2:</h1>
-<p>Maneiras de regular a concentração de proteínas em uma célula Síntese do transcrito primário de RNA Como processar este RNA em mRNA Modificações pós-transcricionais do mRNA Degradação do mRNA Síntese de proteínas Modificação pós-traducional da proteína Direcionamento e transporte da proteína Degradação da proteína</p>
-</section>
-
-<section id="slide-3" class="title-slide slide level1 center">
-<h1>Slide 3:</h1>
-<p>O vocabulário da regulação gênica Gene de manutenção sob expressão constitutiva constantemente expresso em aproximadamente todas as células Gene regulado Os níveis do produto gênico sobem e descem com as necessidades do organismo. Tais genes são induzíveis. capazes de serem ligados Tais genes também são reprimíveis. capazes de serem desligados</p>
-</section>
-
-<section id="slide-4" class="title-slide slide level1 center">
-<h1>Slide 4:</h1>
-<p>A ligação da RNA polimerase aos promotores é um importante alvo de regulação As RNA polimerases se ligam a sequências promotoras próximas ao ponto de início da transcrição.</p>
-<p>A interação RNA pol-promotor influencia grandemente a taxa de iniciação da transcrição.</p>
-<p>Proteínas reguladoras (fatores de transcrição) trabalham para aumentar ou inibir esta interação entre a RNA pol e o DNA promotor.</p>
-</section>
-
-<section id="slide-5" class="title-slide slide level1 center">
-<h1>Slide 5:</h1>
-<p>Uma sequência consenso é encontrada em muitos promotores de E. coli</p>
-<p>A maioria dos promotores bacterianos inclui as regiões conservadas −10 e −35 que interagem com o fator σ da RNA polimerase. Substituições nesta região −10 a −35 geralmente reduzem a afinidade da RNA Pol pelo promotor. Alguns promotores também incluem o elemento a montante que interage com a subunidade α da RNA polimerase.</p>
-</section>
-
-<section id="slide-6" class="title-slide slide level1 center">
-<h1>Slide 6:</h1>
-<p>Mecanismos para regular a transcrição em bactérias Uso de fatores σ reconhecem diferentes classes de promotores permite expressão coordenada de diferentes conjuntos de genes Ligação de outras proteínas (fatores de transcrição) aos promotores reconhecem promotores de genes específicos podem ligar pequenas moléculas sinalizadoras podem sofrer modificações pós-traducionais a afinidade da proteína pelo DNA é alterada pela ligação de ligante ou modificações pós-traducionais permite a expressão de genes específicos em resposta a sinais no ambiente</p>
-</section>
-
-<section id="slide-7" class="title-slide slide level1 center">
-<h1>Slide 7:</h1>
-<p>Regulação por fatores de especificidade como as subunidades σ da RNA Pol Fatores de especificidade alteram a afinidade da RNA polimerase por certos promotores. Exemplo: subunidade σ da RNA Pol de E. coli A maioria dos promotores de E. coli é reconhecida por σ70. Esta subunidade pode ser substituída por um de seis fatores de especificidade adicionais. O choque térmico substituirá σ70 por σ32 e direcionará a RNA Pol para diferentes promotores.</p>
-</section>
-
-<section id="slide-8" class="title-slide slide level1 center">
-<h1>Slide 8:</h1>
-<p>O choque térmico induz a transcrição de novos produtos para proteger a célula Ocorre quando as bactérias são submetidas a estresse térmico A RNA Pol substitui σ70 por σ32 Faz com que a RNA Pol se ligue a um conjunto diferente de promotores → transcrição de novos produtos, incluindo chaperonas que mantêm as proteínas na conformação correta, mesmo no calor</p>
-</section>
-
-<section id="slide-9" class="title-slide slide level1 center">
-<h1>Slide 9:</h1>
-<p>Efetores de pequenas moléculas podem regular ativadores e repressores Repressores reduzem as interações RNA Pol-promotor ou bloqueiam a polimerase. ligam-se a sequências operadoras no DNA geralmente perto de um promotor em bactérias, mas mais distantes em muitos eucariotos Efetores podem se ligar ao repressor e induzir uma mudança conformacional. a mudança pode aumentar ou diminuir a afinidade do repressor pelo operador e assim pode aumentar ou diminuir a transcrição</p>
-</section>
-
-<section id="slide-10" class="title-slide slide level1 center">
-<h1>Slide 10:</h1>
-<p>Ativadores melhoram os contatos entre a RNA polimerase e o promotor Os sítios de ligação no DNA para ativadores são chamados de enhancers. Em bactérias, os enhancers são geralmente adjacentes ao promotor. frequentemente adjacentes a promotores que são “fracos” (ligam a RNA polimerase fracamente), então o ativador é necessário Em eucariotos, os enhancers podem estar muito distantes do promotor.</p>
-</section>
-
-<section id="slide-11" class="title-slide slide level1 center">
-<h1>Slide 11:</h1>
-<p>Regulação negativa A regulação negativa envolve repressores. Exemplo: O repressor se liga ao DNA e desliga a transcrição Alternativa: O sinal faz o repressor se dissociar do DNA; transcrição induzida</p>
-<p>Apesar dos efeitos opostos na transcrição, ambos são regulação negativa</p>
-</section>
-
-<section id="slide-12" class="title-slide slide level1 center">
-<h1>Slide 12:</h1>
-<p>Regulação positiva A regulação positiva envolve ativadores. Aumentam a atividade da RNA polimerase</p>
-<p>Os sítios de ligação de ativadores estão perto de promotores que ligam fracamente a RNA Pol ou não se ligam de forma alguma. Pode permanecer ligado até que uma molécula sinalize a dissociação. Alternativamente, o ativador pode se ligar apenas quando sinalizado.</p>
-</section>
-
-<section id="slide-13" class="title-slide slide level1 center">
-<h1>Slide 13:</h1>
-<p>O looping do DNA permite que enhancers eucarióticos fiquem longe dos promotores Ativadores podem influenciar a transcrição em promotores a milhares de pb de distância. Como? Via formação de alças de DNA O looping pode ser facilitado por proteínas reguladoras arquiteturais. Co-ativadores podem mediar a ligação ligando-se tanto ao ativador quanto à RNA polimerase.</p>
-</section>
-
-<section id="slide-14" class="title-slide slide level1 center">
-<h1>Slide 14:</h1>
-<p>Muitos genes bacterianos são transcritos e regulados juntos em um operon Um operon é um aglomerado de genes compartilhando um promotor e sequências reguladoras. Os genes são transcritos juntos, então os mRNAs são vários genes representados em um mRNA (policistrônico). Primeiro exemplo: o operon lac</p>
-</section>
-
-<section id="slide-15" class="title-slide slide level1 center">
-<h1>Slide 15:</h1>
-<p>O operon lac revela muitos princípios da regulação gênica Trabalho de Jacob e Monod − 1960 Mostra como três genes para o metabolismo da lactose são regulados juntos como um operon: β-galactosidase (lacZ) cliva a lactose para produzir glicose e galactose lactose permease (galactosídeo permease; lacY) transporta lactose para a célula tiogalactosídeo transacetilase (lacA) Que dependem de regulação negativa via um repressor.</p>
-</section>
-
-<section id="slide-16" class="title-slide slide level1 center">
-<h1>Slide 16:</h1>
-<p>Metabolismo da lactose em E. coli Quando a glicose é abundante e a lactose está ausente, as células produzem apenas níveis muito baixos de enzimas para o metabolismo da lactose. A transcrição é reprimida. Se a glicose é escassa e as células são alimentadas com lactose, as células podem usá-la como fonte de energia. As células subitamente expressam os genes para as enzimas do metabolismo da lactose. A transcrição não é mais reprimida.</p>
-</section>
-
-<section id="slide-17" class="title-slide slide level1 center">
-<h1>Slide 17:</h1>
-<p>Metabolismo da lactose em E. coli</p>
-</section>
-
-<section id="slide-18" class="title-slide slide level1 center">
-<h1>Slide 18:</h1>
-<p>Inibindo a transcrição do operon lac via uma proteína repressora Um gene chamado lacI codifica um repressor chamado repressor Lac. Tem seu próprio promotor PI. A transcrição do repressor é independente da transcrição das enzimas que o repressor regula. O repressor pode se ligar a três sítios operadores (O1–O3). O repressor Lac se liga principalmente ao operador O1. O1 é adjacente ao promotor. A ligação do repressor ajuda a impedir que a RNA polimerase se ligue ao promotor. O repressor também se liga a um dos dois operadores secundários, com o DNA formando uma alça entre este operador secundário e O1 (ver Fig. 28-8b). Reduz a transcrição, mas a transcrição ocorre a uma taxa baixa e basal, mesmo com o repressor ligado.</p>
-</section>
-
-<section id="slide-19" class="title-slide slide level1 center">
-<h1>Slide 19:</h1>
-<p>Estrutura do operon lac</p>
-</section>
-
-<section id="slide-20" class="title-slide slide level1 center">
-<h1>Slide 20:</h1>
-<p>Repressor Lac ligado a O1 e O3 com DNA formando alça entre eles</p>
-</section>
-
-<section id="slide-21" class="title-slide slide level1 center">
-<h1>Slide 21:</h1>
-<p>O operon lac é induzido por alolactose A alolactose (um indutor) se liga ao repressor e faz com que ele se dissocie do operador. A β-galactosidase não apenas hidrolisa a lactose, mas também pode isomerizar a lactose em alolactose. [Alolactose] ↑ quando [Lactose] ↑</p>
-</section>
-
-<section id="slide-22" class="title-slide slide level1 center">
-<h1>Slide 22:</h1>
-<p>O operon lac é governado por mais do que a ligação do repressor A disponibilidade de glicose governa a expressão dos genes digestores de lactose via repressão catabólica. Quando a glicose está presente, os genes da lactose são desligados. É mediada por cAMP e proteína receptora de cAMP (CRP ou CAP para proteína ativadora catabólica).</p>
-</section>
-
-<section id="slide-23" class="title-slide slide level1 center">
-<h1>Slide 23:</h1>
-<p>Quando a glicose está ausente, a transcrição do operon lac é estimulada por CRP-cAMP cAMP se liga perto do promotor. estimula a transcrição 50 vezes dobra o DNA o complexo aberto não se forma prontamente sem CRP-cAMP CRP-cAMP só tem este efeito quando o repressor Lac se dissociou. cAMP é produzido quando [glicose] está baixa.</p>
-</section>
-
-<section id="slide-24" class="title-slide slide level1 center">
-<h1>Slide 24:</h1>
-<p>Quando a lactose está ausente Ocorre pouca ou nenhuma transcrição Independentemente de [glicose] ser alta ou baixa, se a lactose está ausente → o repressor permanece ligado…→ nenhuma transcrição mesmo quando CRP-cAMP se liga.</p>
-</section>
-
-<section id="slide-25" class="title-slide slide level1 center">
-<h1>Slide 25:</h1>
-<p>Quando a lactose está presente, a transcrição depende do nível de glicose O repressor se dissocia, mas a transcrição só é estimulada significativamente se o cAMP aumentar.</p>
-</section>
-
-<section id="slide-26" class="title-slide slide level1 center">
-<h1>Slide 26:</h1>
-<p>Dois requisitos para a indução mais forte do operon lac A lactose deve estar presente para formar alolactose para se ligar ao repressor e fazer com que ele se dissocie do operador. reduzindo a repressão [Glicose] deve estar baixa para que o cAMP possa aumentar, ligar-se ao CRP, e o complexo possa se ligar perto do promotor causando ativação</p>
-</section>
-
-<section id="slide-27" class="title-slide slide level1 center">
-<h1>Slide 27:</h1>
-<p>Efeitos combinados de glicose e lactose no operon lac Quando a lactose está baixa, o repressor está ligado: → inibição Quando a lactose está alta, o repressor se dissocia → permitindo a transcrição Quando a glicose está alta, o CRP não está ligado e → a transcrição é atenuada Quando a glicose está baixa, o cAMP está alto e o CRP está ligado → ativação</p>
-</section>
-
-<section id="slide-28" class="title-slide slide level1 center">
-<h1>Slide 28:</h1>
-<p>Motivos de ligação proteína-DNA Alguns arranjos proteicos são usados em milhares de diferentes proteínas reguladoras e são, portanto, chamados de motivos. hélice-Volta-hélice usado pelo repressor Lac dedo de zinco zíper de leucina e assim por diante</p>
-</section>
-
-<section id="slide-29" class="title-slide slide level1 center">
-<h1>Slide 29:</h1>
-<p>O motivo hélice-Volta-hélice é comum em proteínas de ligação ao DNA ~20 aa uma α hélice para reconhecimento do DNA (vermelha no próximo slide), então uma volta β, então outra α hélice ligação específica de sequência devido a contatos específicos entre a hélice de reconhecimento e o sulco maior Quatro motivos hélice-Volta-hélice de ligação ao DNA (cinza) no repressor Lac</p>
-</section>
-
-<section id="slide-30" class="title-slide slide level1 center">
-<h1>Slide 30:</h1>
-<p>Motivo hélice-Volta-hélice</p>
-</section>
-
-<section id="slide-31" class="title-slide slide level1 center">
-<h1>Slide 31:</h1>
-<p>O motivo dedo de zinco é comum em fatores de transcrição eucarióticos ~30 aa A porção “dedo” é uma alça peptídica cruzada por Zn2+ Zn2+ geralmente coordenado por 4 Cys, ou 2 Cys, 2 His Interagem com DNA ou RNA A ligação é fraca, então vários dedos de zinco frequentemente atuam em tandem. A ligação pode variar de específica de sequência a aleatória.</p>
-</section>
-
-<section id="slide-32" class="title-slide slide level1 center">
-<h1>Slide 32:</h1>
-<p>Dedos de zinco</p>
-</section>
-
-<section id="slide-33" class="title-slide slide level1 center">
-<h1>Slide 33:</h1>
-<p>O motivo zíper de leucina Dímero de duas α hélices anfipáticas mais um domínio de ligação ao DNA Cada hélice é hidrofóbica em um lado e hidrofílica no outro. O lado hidrofóbico é o contato entre os dois monômeros. Aproximadamente a cada sétimo resíduo nas hélices é Leu. As hélices formam uma bobina enrolada. O domínio de ligação ao DNA tem resíduos básicos (Lys, Arg) para interagir com o DNA polianiônico.</p>
-</section>
-
-<section id="slide-34" class="title-slide slide level1 center">
-<h1>Slide 34:</h1>
-<p>Estrutura de um zíper de leucina: GCN4 de levedura</p>
-</section>
-
-<section id="slide-35" class="title-slide slide level1 center">
-<h1>Slide 35:</h1>
-<p>A regulação gênica eucariótica depende do controle combinatório Em levedura, existem apenas 300 fatores de transcrição para milhares de genes. Os fatores de transcrição se combinam e se alternam. Diferentes combinações regulam diferentes genes. A regulação gênica eucariótica depende de interações proteína-proteína.</p>
-</section>
-
-<section id="slide-36" class="title-slide slide level1 center">
-<h1>Slide 36:</h1>
-<p>Domínio de ligação ao RNA eucariótico Motivos de reconhecimento de RNA – (RRMs) 90−100 aminoácidos – folha β antiparalela de quatro fitas com duas α hélices Encontrados em ativadores gênicos e se ligam tanto a DNA quanto a RNA A ligação ao DNA induz a transcrição. A ligação a lncRNAs (RNAs longos não codificantes) força as proteínas a competir com o DNA pela ligação, diminuindo assim a transcrição gênica. Podem se ligar a mRNA, rRNA ou outros ncRNAs. Este motivo pode ser parte de proteínas reguladoras de ligação ao DNA ou pode ocorrer em proteínas que se ligam apenas a RNA.</p>
-</section>
-
-<section id="slide-37" class="title-slide slide level1 center">
-<h1>Slide 37:</h1>
-<p>RRM eucariótico ligando-se a DNA e RNA</p>
-</section>
-
-<section id="slide-38" class="title-slide slide level1 center">
-<h1>Slide 38:</h1>
-<p>Biossíntese de aminoácidos regulada por atenuação transcricional Operons bacterianos também são encontrados para vias biossintéticas. O operon trp é regulado por atenuação da transcrição. A transcrição começa mas é então interrompida por um sinal de parada (atenuador). Depende do fato de que, em bactérias, a transcrição e a tradução podem prosseguir simultaneamente. A sequência atenuadora está na região 5’ de uma sequência líder, e pode fazer o ribossomo estagnar.</p>
-</section>
-
-<section id="slide-39" class="title-slide slide level1 center">
-<h1>Slide 39:</h1>
-<p>Papel do atenuador O atenuador (roxo, próximo slide), que é parte do líder (azul claro) determina: se a transcrição será atenuada no final do líder ou, se a transcrição continuará nos genes para a síntese de Trp</p>
-</section>
-
-<section id="slide-40" class="title-slide slide level1 center">
-<h1>Slide 40:</h1>
-<p>O operon trp</p>
-</section>
-
-<section id="slide-41" class="title-slide slide level1 center">
-<h1>Slide 41:</h1>
-<p>A região líder pode formar diferentes estruturas em grampo O líder tem 162 nucleotídeos de comprimento. inclui segmentos 1−4 Se os segmentos 3 e 4 formarem pares de bases, eles formam uma estrutura em grampo que é o sinal de atenuação. Se os segmentos 2 e 3 formarem pares de bases, a transcrição prossegue e as enzimas sintéticas de trp são produzidas. sem atenuação</p>
-</section>
-
-<section id="slide-42" class="title-slide slide level1 center">
-<h1>Slide 42:</h1>
-<p>Os quatro segmentos da região líder de Trp</p>
-</section>
-
-<section id="slide-43" class="title-slide slide level1 center">
-<h1>Slide 43:</h1>
-<p>O par 3–4 (atenuador) e o par 2–3</p>
-</section>
-
-<section id="slide-44" class="title-slide slide level1 center">
-<h1>Slide 44:</h1>
-<p>Operon trp quando a síntese de Trp não é necessária (tRNATrp está alto)</p>
-</section>
-
-<section id="slide-45" class="title-slide slide level1 center">
-<h1>Slide 45:</h1>
-<p>Operon trp quando os níveis de Trp estão baixos, tRNATrp não abundante, e a síntese de Trp é necessária</p>
-</section>
-
-<section id="slide-46" class="title-slide slide level1 center">
-<h1>Slide 46:</h1>
-<p>Uma proteína repressora também regula a transcrição de TRP O operon Trp também tem um repressor que se liga ao DNA na presença de triptofano. O repressor Trp é um homodímero. Quando Trp é abundante, ele se liga ao repressor, faz com que ele se ligue ao operador e retarda a expressão dos genes para a síntese de Trp. Tem motivos hélice-Volta-hélice que interagem com o DNA via o sulco maior.</p>
-</section>
-
-<section id="slide-47" class="title-slide slide level1 center">
-<h1>Slide 47:</h1>
-<p>Regulação da resposta SOS Resposta SOS = resposta a dano extenso ao DNA resulta em parada do ciclo celular e ativação de sistemas de reparo do DNA Normalmente, os genes SOS são reprimidos pelo repressor LexA. LexA se liga a operadores em vários genes. O DNA danificado produz muitas fitas simples. ssDNA é ligado pela proteína RecA (ou, em eucariotos, Rad51). ativa a capacidade de RecA de interagir com o repressor LexA RecA se liga ao repressor LexA, fazendo com que ele se autoclivem e se dissocie do DNA. RecA é chamada de co-protease.</p>
-</section>
-
-<section id="slide-48" class="title-slide slide level1 center">
-<h1>Slide 48:</h1>
-<p>Regulação da resposta SOS em E. coli</p>
-</section>
-
-<section id="slide-49" class="title-slide slide level1 center">
-<h1>Slide 49:</h1>
-<p>A síntese de proteínas ribossômicas e rRNA é controlada na tradução Quando as bactérias precisam de mais proteína (como no crescimento celular), elas produzem mais ribossomos. A síntese de ribossomos consome energia e recursos, então é altamente regulada. Os operons de proteínas ribossômicas (r-proteínas) são regulados via feedback traducional (próximo slide).</p>
-</section>
-
-<section id="slide-50" class="title-slide slide level1 center">
-<h1>Slide 50:</h1>
-<p>Mecanismo de feedback traducional Cada operon para uma r-proteína codifica um repressor traducional. o repressor se liga ao mRNA e bloqueia a tradução O repressor tem maior afinidade pelo rRNA do que pelo mRNA. então a tradução é reprimida apenas quando a síntese de r-proteínas excede um nível necessário para produzir ribossomos</p>
-</section>
-
-<section id="slide-51" class="title-slide slide level1 center">
-<h1>Slide 51:</h1>
-<p>A síntese de rRNA também é regulada pela disponibilidade de aminoácidos A resposta estringente ocorre quando as concentrações de aa estão baixas. A falta de aa produz tRNA descarregado. O tRNA descarregado se liga ao sítio A ribossômico. A síntese de rRNA desencadeia uma cascata que começa com a ligação do fator estringente (RelA) ao ribossomo.</p>
-</section>
-
-<section id="slide-52" class="title-slide slide level1 center">
-<h1>Slide 52:</h1>
-<p>O fator estringente catalisa a formação de um mensageiro incomum baseado em guanosina O fator estringente catalisa a formação do nucleotídeo guanosina tetrafosfato (ppGpp). É formado pela adição de difosfato (pirofosfato) à extremidade 3’ do GTP. Então uma fosforilase cliva um fosfato para produzir ppGpp. A ligação de ppGpp à RNA polimerase reduz a síntese de rRNA.</p>
-</section>
-
-<section id="slide-53" class="title-slide slide level1 center">
-<h1>Slide 53:</h1>
-<p>Resposta estringente em E. coli</p>
-</section>
-
-<section id="slide-54" class="title-slide slide level1 center">
-<h1>Slide 54:</h1>
-<p>Alguns RNAs participam da regulação Regulação “Cis”: uma molécula afeta sua própria função Regulação “Trans”: uma molécula é afetada por outra molécula separada Exemplo: mRNA do gene rpoS (fator sigma da RNA polimerase) que codifica σS, um fator de especificidade usado por E. coli em condições de estresse como inanição quando σS é necessário para transcrever genes de resposta ao estresse</p>
-</section>
-
-<section id="slide-55" class="title-slide slide level1 center">
-<h1>Slide 55:</h1>
-<p>sRNAs trans-atuantes facilitam a tradução do mRNA de σS O mRNA de σS está presente em níveis baixos mas não é traduzido devido a uma estrutura em grampo que inibe sua ligação aos ribossomos. sRNAs (pequenos RNAs) se ligam a este mRNA e inibem a formação do grampo. Estes sRNAs incluem DsrA e RprA. As interações sRNA-mRNA são facilitadas por uma proteína chaperona chamada Hfq.</p>
-</section>
-
-<section id="slide-56" class="title-slide slide level1 center">
-<h1>Slide 56:</h1>
-<p>Regulação da função do mRNA bacteriano em trans por sRNA</p>
-</section>
-
-<section id="slide-57" class="title-slide slide level1 center">
-<h1>Slide 57:</h1>
-<p>Ativação da tradução bacteriana por pequenas moléculas de RNA A sequência Shine−Dalgarno de ligação ao ribossomo é sequestrada em uma estrutura em haste-alça no mRNA. Na presença da proteína Hfq, o pequeno RNA regulador DsrA se liga ao mRNA. A ligação de DsrA abre a haste-alça e permite a ligação do mRNA ao ribossomo. O RNA DsrA promove a tradução.</p>
-</section>
-
-<section id="slide-58" class="title-slide slide level1 center">
-<h1>Slide 58:</h1>
-<p>Inibição da tradução bacteriana por pequenas moléculas de RNA A sequência Shine−Dalgarno de ligação ao ribossomo é sequestrada em uma estrutura em haste-alça no mRNA. Na presença da proteína Hfq, o pequeno RNA regulador OxyS se liga ao mRNA. A ligação de OxyS bloqueia o sítio de ligação do ribossomo no mRNA. O RNA OxyS inibe a tradução.</p>
-</section>
-
-<section id="slide-59" class="title-slide slide level1 center">
-<h1>Slide 59:</h1>
-<p>Regulação Cis por riboswitches Riboswitch = domínio de um mRNA que pode ligar um ligante de pequena molécula A ligação do ligante afeta a conformação do mRNA e sua atividade. Assim, os riboswitches permitem que o mRNA participe de sua própria regulação e responda a mudanças nas concentrações do ligante.</p>
-</section>
-
-<section id="slide-60" class="title-slide slide level1 center">
-<h1>Slide 60:</h1>
-<p>Riboswitches são uma área de pesquisa em desenvolvimento Riboswitches foram encontrados para responder a muitas coenzimas, metabólitos, e assim por diante. Eles também são encontrados em íntrons eucarióticos e parecem regular o splicing. Alguns riboswitches são exclusivos de bactérias e são, portanto, um alvo para antibióticos.</p>
-</section>
-
-<section id="slide-61" class="title-slide slide level1 center">
-<h1>Slide 61:</h1>
-<p>Regulação por recombinação gênica Processos podem remover promotores em relação à sequência codificante ou podem colocar genes em múltiplas orientações para alterar a expressão. Exemplo: Genes de flagelina em Salmonella Em uma orientação fljB é expresso com um repressor para o gene fljC. Em outra orientação, apenas fljC é expresso. O processo é chamado de variação de fase.</p>
-</section>
-
-<section id="slide-62" class="title-slide slide level1 center">
-<h1>Slide 62:</h1>
-<p>Variação de fase – Regulação dos genes de flagelina</p>
-</section>
-
-<section id="slide-63" class="title-slide slide level1 center">
-<h1>Slide 63:</h1>
-<p>TABELA 28-1 Exemplos de regulação gênica por recombinação Sistema Recombinase/sítio de recombinação Tipo de recombinação Função Variação de fase (Salmonella) Hin/hix Específica de sítio Expressão alternativa de dois genes de flagelina permite evasão da resposta imune do hospedeiro. Faixa de hospedeiro (bacteriófago μ) Gin/gix Específica de sítio Expressão alternativa de dois conjuntos de genes de fibra da cauda afeta a faixa de hospedeiro. Troca de tipo de acasalamento (levedura) Endonuclease HO, proteína RAD52, outras proteínas/MAT Conversão gênica não recíprocaa Expressão alternativa de dois tipos de acasalamento de levedura, a e α, cria células de diferentes tipos de acasalamento que podem acasalar e sofrer meiose. Variação antigênica (tripanossomos)b Varia Conversão gênica não recíprocaa Expressão sucessiva de diferentes genes que codificam as glicoproteínas variáveis de superfície (VSGs) permite evasão da resposta imune do hospedeiro. aNa conversão gênica não recíproca (uma classe de eventos de recombinação não discutida no Capítulo 25), a informação genética é movida de uma parte do genoma (onde é silenciosa) para outra (onde é expressa). A reação é semelhante à transposição replicativa (ver Fig. 25-42). bOs tripanossomos causam a doença do sono africana e outras doenças (ver Box 6-3). A superfície externa de um tripanossomo é composta de múltiplas cópias de uma única VSG, o principal antígeno de superfície. Uma célula pode mudar os antígenos de superfície para mais de 100 formas diferentes, impedindo uma defesa eficaz pelo sistema imunológico do hospedeiro.</p>
-</section>
-
-<section id="slide-64" class="title-slide slide level1 center">
-<h1>Slide 64:</h1>
-<p>Características da regulação gênica eucariótica O acesso dos promotores eucarióticos à RNA polimerase é impedido pela estrutura da cromatina. portanto requer remodelação da cromatina Mecanismos de regulação positiva predominam e são necessários até para um nível basal de expressão gênica. A expressão gênica eucariótica requer um conjunto complicado de proteínas.</p>
-</section>
-
-<section id="slide-65" class="title-slide slide level1 center">
-<h1>Slide 65:</h1>
-<p>Três características da cromatina transcricionalmente ativa Eucromatina = cromatina menos condensada, distinguida da heterocromatina transcricionalmente inativa Remodelação da cromatina de genes transcricionalmente ativos: nucleossomos reposicionados variantes de histonas modificações covalentes nos nucleossomos</p>
-</section>
-
-<section id="slide-66" class="title-slide slide level1 center">
-<h1>Slide 66:</h1>
-<p>Os nucleossomos podem ser reestruturados por complexos proteicos específicos Complexo SWI/SNF (SWItch/Sucrose NonFermentable) remodela a cromatina para espaçar irregularmente os nucleossomos estimula a ligação de fatores de transcrição trabalha com proteínas da família ISWI (imitation switch) alteração dependente de ATP do espaçamento entre nucleossomos, e assim por diante</p>
-</section>
-
-<section id="slide-67" class="title-slide slide level1 center">
-<h1>Slide 67:</h1>
-<p>Remodelação de nucleossomos As células eucarióticas geralmente têm 9−10 CHD diferentes (chromodomain helicase DNA-binding) agrupados em três subfamílias. Cada família tem um papel especializado. Ex: família INO80: papéis na remodelação da cromatina e reparo do DNA SWR1 – promove troca de subunidades em nucleossomos induzindo variantes de histonas Ex: H2Az – encontrado em regiões transcricionalmente ativas</p>
-</section>
-
-<section id="slide-68" class="title-slide slide level1 center">
-<h1>Slide 68:</h1>
-<p>Modificação covalente de histonas Metilação Fosforilação Acetilação Ubiquitinação Sumoilação Ocorrem principalmente no domínio N-terminal das histonas encontradas perto do exterior da partícula do nucleossomo</p>
-</section>
-
-<section id="slide-69" class="title-slide slide level1 center">
-<h1>Slide 69:</h1>
-<p>A modificação de histonas altera a transcrição A modificação covalente de histonas permite o recrutamento de enzimas e fatores de transcrição. Metilação de Lys-4 e Lys-36 na histona 3 (H3) e Arg de H3 e H4: resulta em ativação transcricional recruta histonas acetiltransferases (HATs) que então acetilam uma Lys particular revertida por histonas desacetilases (HDACs) que tornam a cromatina inativa A acetilação de Lys resulta em diminuição da afinidade da histona pelo DNA.</p>
-</section>
-
-<section id="slide-70" class="title-slide slide level1 center">
-<h1>Slide 70:</h1>
-<p>TABELA 28-2 Alguns complexos enzimáticos que catalisam mudanças estruturais da cromatina associadas à transcrição Complexo enzimático a Estrutura oligomérica (número de polipeptídeos) Fonte Atividades Movimento, substituição ou edição de histonas, requerendo ATP Família SWI/SNF 8–17 Mr &gt; 106 Eucariotos Remodelação de nucleossomos; ativação transcricional Família ISWI 2–4 Eucariotos Remodelação de nucleossomos; repressão transcricional; ativação transcricional em alguns casos Família CHD 1–10 Eucariotos Remodelação de nucleossomos; ejeção de nucleossomos para ativação transcricional; alguns têm papéis repressivos Família INO80 &gt;10 Eucariotos Remodelação de nucleossomos e ativação transcricional; membro da família SWR1 engaja na substituição de H2A-H2B por H2AZ-H2B Modificação de histonas GCN5-ADA2-ADA3 3 Levedura GCN5 tem atividade HAT tipo A SAGA/PCAF &gt;20 Eucariotos Inclui GCN5-ADA2-ADA3; acetila resíduos em H3, H2B, H2AZ NuA4 ≥12 Eucariotos Componente EsaI tem atividade HAT; acetila H4, H2A e H2AZ Chaperonas de histonas que não requerem ATP HIRA 1 Eucariotos Deposição de H3.3 durante a transcrição aAs abreviações para genes e proteínas eucarióticos são frequentemente mais confusas ou obscuras do que as usadas para bactérias. SWI (switching) foi descoberta como uma proteína necessária para a expressão de certos genes envolvidos na troca de tipo de acasalamento em levedura, e SNF (sucrose nonfermenting) como um fator para a expressão do gene da sacarase de levedura. Estudos subsequentes revelaram múltiplas proteínas SWI e SNF que atuam em um complexo. O complexo SWI/SNF tem um papel na expressão de uma ampla gama de genes e foi encontrado em muitos eucariotos, incluindo humanos. ISWI é imitation SWI. CHD é chromodomain, helicase, DNA binding; INO80, inositol-requiring 80; e SWR1, SWi2/Snf2-related ATPase 1. O complexo das proteínas GCN5 (general control nonderepressible) e ADA (alteration/deficiency activation) foi descoberto durante a investigação da regulação de genes do metabolismo de nitrogênio em levedura. Essas proteínas podem ser parte do complexo maior SAGA (SPF, ADA2,3, GCN5, acetiltransferase) em leveduras. O equivalente de SAGA em humanos é PCAF (p300/CBP-associated factor). NuA4 é nucleosome acetyltransferase of H4; ESA1, essential SAS2-related acetyltransferase. HIRA é histone regulator A.</p>
-</section>
-
-<section id="slide-71" class="title-slide slide level1 center">
-<h1>Slide 71:</h1>
-<p>Ideia de um “código de nucleossomos” ou “código de histonas” Alguns especulam que os genomas codificam instruções para a organização dos nucleossomos. Os nucleossomos parecem ocorrer em sequências específicas. As modificações covalentes parecem ocorrer em regiões/sequências específicas. Um código de posicionamento de nucleossomos ou código de modificação de histonas explica essas observações.</p>
-</section>
-
-<section id="slide-72" class="title-slide slide level1 center">
-<h1>Slide 72:</h1>
-<p>Regulação positiva de promotores eucarióticos A transcrição gênica eucariótica é geralmente dependente de proteínas ativadoras, não da afinidade da RNA Pol. A maioria dos promotores é inacessível, tornando os repressores redundantes. O controle combinatório fornece um controle positivo mais preciso para a regulação gênica. A regulação negativa existe mas tipicamente envolve lncRNAs, não proteínas.</p>
-</section>
-
-<section id="slide-73" class="title-slide slide level1 center">
-<h1>Slide 73:</h1>
-<p>A RNA polimerase II requer cinco tipos de proteínas Ativadores de transcrição (enhancers) proteínas que se ligam a sequências ativadoras a montante (UASs) Reguladores arquiteturais para facilitar o looping do DNA Proteínas de modificação/remodelação da cromatina Co-ativadores agem indiretamente (com outras proteínas, não com o DNA) Fatores de transcrição basais (gerais)</p>
-</section>
-
-<section id="slide-74" class="title-slide slide level1 center">
-<h1>Slide 74:</h1>
-<p>As proteínas enhancer são diversas Podem se ligar a milhares de nucleotídeos de distância da caixa TATA do promotor Podem ter domínios de ligação ao DNA, de ligação a proteínas e/ou de ligação a moléculas sinalizadoras podem se ligar a múltiplas proteínas Alguns regulam alguns genes; alguns regulam muitas centenas de genes</p>
-</section>
-
-<section id="slide-75" class="title-slide slide level1 center">
-<h1>Slide 75:</h1>
-<p>Reguladores arquiteturais regulam o looping O looping do DNA permite que enhancers distantes modulem a montagem nos promotores. Exemplo: proteínas do grupo de alta mobilidade (HMG) têm múltiplas funções, incluindo regulação arquitetural</p>
-</section>
-
-<section id="slide-76" class="title-slide slide level1 center">
-<h1>Slide 76:</h1>
-<p>Co-ativadores auxiliam a RNA polimerase O complexo Mediator se liga ao domínio carboxi-terminal (CTD) da RNA Pol II necessário tanto para a transcrição basal quanto regulada em muitos promotores posteriormente fornece superfície de montagem para outros complexos A proteína de ligação à TATA é o primeiro componente do complexo de pré-iniciação (PIC) na típica caixa TATA de um promotor</p>
-</section>
-
-<section id="slide-77" class="title-slide slide level1 center">
-<h1>Slide 77:</h1>
-<p>Detalhes da regulação eucariótica que estão emergindo A ligação de ativadores desencadeia muitos promotores a ligar a RNA Pol II. A ligação de um ativador parece permitir a ligação de ativadores adicionais. Frequentemente, os componentes se ligam em uma ordem regular. As histonas são deslocadas à medida que os ativadores se ligam. O processo se coordena com a remodelação da cromatina.</p>
-</section>
-
-<section id="slide-78" class="title-slide slide level1 center">
-<h1>Slide 78:</h1>
-<p>Metabolismo da galactose em levedura A regulação dos genes para importar e metabolizar galactose em levedura ilustra princípios importantes. Os genes para o metabolismo da galactose (GAL) estão distribuídos por vários cromossomos. Mas todos têm promotores semelhantes. Caixa TATA, sequências Inr, sequência ativadora a montante (UASG) reconhecida pela proteína Gal4 (Gal4p)</p>
-</section>
-
-<section id="slide-79" class="title-slide slide level1 center">
-<h1>Slide 79:</h1>
-<p>Todos os genes GAL são regulados por um conjunto comum de proteínas A galactose se liga a Gal3p, então forma um complexo com Gal4p e Gal80p. Permite que Gal4p seja ativador. Gal4 também recruta os complexos SWI/NSF e mediador para abrir a cromatina.</p>
-</section>
-
-<section id="slide-80" class="title-slide slide level1 center">
-<h1>Slide 80:</h1>
-<p>TABELA 28-3 Genes do metabolismo da galactose em levedura Gene Função da proteína Localização cromossômica Tamanho da proteína (número de resíduos) Expressão relativa da proteína em diferentes fontes de carbono Glicose Glicerol Galactose Genes regulados GAL1 Galactoquinase II 528 – – +++ GAL2 Galactose permease XII 574 – – +++ PGM2 Fosfoglucomutase XIII 569 + + ++ GAL7 Galactose 1-fosfato uridililtransferase II 365 – – +++ GAL10 UDP-glicose 4-epimerase II 699 – – +++ MEL1 α-Galactosidase II 453 – + ++ Genes reguladores GAL3 Indutor IV 520 – + ++ GAL4 Ativador transcricional XVI 881 +/– + + GAL80 Inibidor transcricional XIII 435 + + ++ Fonte: Informações de R. Reece e A. Platt, Bioessays 19:1001, 1997.</p>
-</section>
-
-<section id="slide-81" class="title-slide slide level1 center">
-<h1>Slide 81:</h1>
-<p>Características da regulação mediada por hormônios O complexo hormônio-receptor se liga a regiões do DNA chamadas elementos de resposta hormonal (HREs). Os receptores hormonais têm um domínio de ligação ao DNA com dedos de zinco. Os receptores hormonais também têm uma região de ligação ao ligante no C-terminal que é altamente variável entre diferentes receptores.</p>
-</section>
-
-<section id="slide-82" class="title-slide slide level1 center">
-<h1>Slide 82:</h1>
-<p>Dois tipos de receptores hormonais Tipo 1 monomérico (NR) ― receptores para hormônios sexuais e glicocorticoides encontrados no citoplasma em complexo com Hsp70 quando o hormônio se liga, Hsp70 se dissocia o receptor dimeriza expõe a região de localização nuclear então o complexo hormônio-receptor viaja para o núcleo para ser ativador transcricional</p>
-</section>
-
-<section id="slide-83" class="title-slide slide level1 center">
-<h1>Slide 83:</h1>
-<p>Tipo II (inclui receptor de hormônio tireoidiano; TR) encontrado no núcleo ligado ao DNA e ao correpressor receptor retinoide X (RXR) o hormônio se liga, o correpressor se dissocia o complexo receptor-hormônio então ativa a transcrição</p>
-<p>Dois tipos de receptores hormonais</p>
-</section>
-
-<section id="slide-84" class="title-slide slide level1 center">
-<h1>Slide 84:</h1>
-<p>A expressão gênica eucariótica também é regulada por hormônios peptídicos 2° mensageiros levam à ativação de fatores de transcrição Exemplo: via β-adrenérgica ↑cAMP ativa a proteína quinase A (PKA). A PKA entra no núcleo e fosforila a proteína de ligação ao elemento de resposta ao cAMP (CREB). CREB é um ativador transcricional de genes que levam ao uso de combustível, em vez de armazenamento de combustível.</p>
-</section>
-
-<section id="slide-85" class="title-slide slide level1 center">
-<h1>Slide 85:</h1>
-<p>Quatro mecanismos de regulação da tradução Fosforilação de fatores de iniciação da tradução Repressores traducionais (tipicamente se ligam à UTR 3’) Disrupção das interações eIF4E e eIF4G Regulação mediada por RNA (silenciamento gênico)</p>
-</section>
-
-<section id="slide-86" class="title-slide slide level1 center">
-<h1>Slide 86:</h1>
-<p>Micro-RNAs previnem a tradução do mRNA Micro-RNAs (miRNAs) silenciam genes ligando-se a mRNAs podem prevenir a transcrição do mRNA clivando-o (via endonucleases Drosha ou Dicer) ou bloqueando-o Alguns miRNAs são produzidos brevemente durante o desenvolvimento; são chamados de pequenos RNAs temporais (stRNAs).</p>
-</section>
-
-<section id="slide-87" class="title-slide slide level1 center">
-<h1>Slide 87:</h1>
-<p>Pesquisadores podem desligar genes artificialmente via interferência de RNA Qualquer dsRNA que corresponda a um mRNA e seja introduzido em uma célula será clivado por Dicer em segmentos curtos chamados pequenos RNAs interferentes (siRNAs). Estes se ligarão ao mRNA para silenciar sua tradução. O processo é chamado de interferência de RNA.</p>
-</section>
-
-<section id="slide-88" class="title-slide slide level1 center">
-<h1>Slide 88:</h1>
-<p>Silenciamento gênico por interferência de RNA</p>
-</section>
-
-<section id="slide-89" class="title-slide slide level1 center">
-<h1>Slide 89:</h1>
-<p>ncRNAs também regulam a expressão gênica Referidos como lncRNAs quando maiores que 200 nt exemplo: HSR1 – lncRNA (~600 nt) interage com eEF1a para regular a tradução em células sob estresse exemplo: 7SK – liga-se ao fator de transcrição pTEFb da RNA Pol II para reprimir a elongação Nosso conhecimento sobre ncRNAs está se expandindo rapidamente à medida que mais pesquisas continuam a explorar este campo.</p>
-</section>
-
-<section id="slide-90" class="title-slide slide level1 center">
-<h1>Slide 90:</h1>
-<p>Proteínas reguladoras controlam o desenvolvimento O desenvolvimento embrionário requer coordenação e regulação complexas e intrincadas da expressão gênica. Mais genes são expressos durante o desenvolvimento inicial do que em qualquer outra parte do ciclo de vida em um tecido diferenciado. exemplo: ouriço-do-mar com ~18.500 mRNAs diferentes no oócito versus ~6.000 mRNAs diferentes em um tecido diferenciado</p>
-</section>
-
-<section id="slide-91" class="title-slide slide level1 center">
-<h1>Slide 91:</h1>
-<p>Proteínas reguladoras controlam o desenvolvimento A polaridade deve ser estabelecida (anterior vs.&nbsp;posterior e dorsal vs.&nbsp;ventral). O corpo do embrião pode ter segmentos repetidos (Drosophila) (metamerismo) com características características. Morfógenos, proteínas que fazem os tecidos circundantes mudarem de forma, afetam o desenvolvimento. Genes tanto da mãe (genes maternos) quanto do embrião afetam o desenvolvimento e a segmentação adequada.</p>
-</section>
-
-<section id="slide-92" class="title-slide slide level1 center">
-<h1>Slide 92:</h1>
-<p>Genes homeóticos versus maternos Genes homeóticos – especificam o desenvolvimento de órgãos e apêndices em um segmento corporal particular Genes Hox – homeobox – contém uma sequência conservada presente em todos esses genes Genes maternos – genes expressos em células nutridoras e foliculares que afetam a polaridade inicial e o desenvolvimento dos eixos (bicoid e nanos)</p>
-</section>
-
-<section id="slide-93" class="title-slide slide level1 center">
-<h1>Slide 93:</h1>
-<p>Proteínas reguladoras controlam o desenvolvimento Bicoid – um fator de transcrição que ativa a expressão de vários genes de segmentação; repressor traducional que inativa certos mRNAs depositados no polo anterior A falta de Bicoid resulta em um embrião sem cabeça ou tórax e dois abdomens. Nanos – proteína repressora traducional depositada no posterior do ovo</p>
-</section>
-
-<section id="slide-94" class="title-slide slide level1 center">
-<h1>Slide 94:</h1>
-<p>Regulação traducional do desenvolvimento anteroposterior</p>
-</section>
-
-<section id="slide-95" class="title-slide slide level1 center">
-<h1>Slide 95:</h1>
-<p>Genes homeóticos Frequentemente encontrados em aglomerados e são altamente conservados entre animais</p>
-</section>
-
-<section id="slide-96" class="title-slide slide level1 center">
-<h1>Slide 96:</h1>
-<p>Potencial de desenvolvimento das células-tronco As células-tronco têm o potencial de se diferenciar em vários tecidos. Células totipotentes têm a capacidade de se diferenciar em QUALQUER tipo de tecido ou até mesmo um organismo completo. Células pluripotentes são capazes de se diferenciar em qualquer uma das três camadas germinativas e muitos tipos de tecidos, mas não podem formar um organismo completo. Células unipotentes podem se diferenciar em apenas um tipo de célula ou tecido.</p>
-</section>
-
-<section id="slide-97" class="title-slide slide level1 center">
-<h1>Slide 97:</h1>
-<p>Potencial de desenvolvimento das células-tronco Células-tronco embrionárias células pluripotentes do blastocisto usadas em pesquisa com células-tronco embrionárias Células-tronco adultas potencial limitado em comparação com as embrionárias células-tronco hematopoiéticas – podem dar origem a diferentes células no nicho ou microambiente consideradas multipotentes exemplo: células-tronco hematopoiéticas da medula óssea – dão origem a muitos tipos de células sanguíneas e àquelas que podem regenerar osso, mas não fígado, rim, e assim por diante</p>
-</section>
-
-<section id="slide-98" class="title-slide slide level1 center">
-<h1>Slide 98:</h1>
-<p>Potencial de desenvolvimento das células-tronco</p>
+  <p class="date">01/12/2026</p>
+</section>
+<section id="regulação-da-expressão-gênica" class="slide level2 center">
+<h2>28 | Regulação da Expressão Gênica</h2>
+<p><a href="../imgs/cap28.image28.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img data-src="../imgs/cap28.image28.png"></a></p>
+<p><small>© 2017 W. H. Freeman and Company</small></p>
+</section>
+<section id="maneiras-de-regular-a-concentração-de-proteínas-em-uma-célula" class="slide level2 center">
+<h2>Maneiras de regular a concentração de proteínas em uma célula</h2>
+<ul>
+<li>Síntese do transcrito primário de RNA</li>
+<li>Como processar este RNA em mRNA</li>
+<li>Modificações pós-transcricionais do mRNA</li>
+<li>Degradação do mRNA</li>
+<li>Síntese de proteínas</li>
+<li>Modificação pós-traducional da proteína</li>
+<li>Direcionamento e transporte da proteína</li>
+<li>Degradação da proteína</li>
+</ul>
+<p><a href="../imgs/cap28.image09.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img data-src="../imgs/cap28.image09.jpg"></a></p>
+</section>
+<section id="o-vocabulário-da-regulação-gênica" class="slide level2 center">
+<h2>O vocabulário da regulação gênica</h2>
+<ul>
+<li><strong>Gene de manutenção</strong>
+<ul>
+<li>sob expressão constitutiva</li>
+<li>constantemente expresso em aproximadamente todas as células</li>
+</ul></li>
+<li><strong>Gene regulado</strong>
+<ul>
+<li>Os níveis do produto gênico sobem e descem com as necessidades do organismo.</li>
+<li>Tais genes são <strong>induzíveis</strong>: capazes de serem ligados.</li>
+<li>Tais genes também são <strong>reprimíveis</strong>: capazes de serem desligados.</li>
+</ul></li>
+</ul>
+</section>
+<section id="a-ligação-da-rna-polimerase-aos-promotores-é-um-importante-alvo-de-regulação" class="slide level2 center">
+<h2>A ligação da RNA polimerase aos promotores é um importante alvo de regulação</h2>
+<ul>
+<li>As RNA polimerases se ligam a sequências promotoras próximas ao ponto de início da transcrição.</li>
+<li>A interação RNA pol-promotor influencia grandemente a taxa de iniciação da transcrição.</li>
+<li>Proteínas reguladoras (fatores de transcrição) trabalham para aumentar ou inibir esta interação entre a RNA pol e o DNA promotor.</li>
+</ul>
+</section>
+<section id="uma-sequência-consenso-é-encontrada-em-muitos-promotores-de-e.-coli" class="slide level2 center">
+<h2>Uma sequência consenso é encontrada em muitos promotores de E. coli</h2>
+<ul>
+<li>A maioria dos promotores bacterianos inclui as regiões conservadas −10 e −35 que interagem com o fator σ da RNA polimerase.</li>
+<li>Substituições nesta região −10 a −35 geralmente reduzem a afinidade da RNA Pol pelo promotor.</li>
+<li>Alguns promotores também incluem o elemento a montante que interage com a subunidade α da RNA polimerase.</li>
+</ul>
+<p><a href="../imgs/cap28.image01.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img data-src="../imgs/cap28.image01.jpg"></a></p>
+</section>
+<section id="mecanismos-para-regular-a-transcrição-em-bactérias" class="slide level2 center">
+<h2>Mecanismos para regular a transcrição em bactérias</h2>
+<ul>
+<li><strong>Uso de fatores σ</strong>
+<ul>
+<li>reconhecem diferentes classes de promotores</li>
+<li>permite expressão coordenada de diferentes conjuntos de genes</li>
+</ul></li>
+<li><strong>Ligação de outras proteínas (fatores de transcrição) aos promotores</strong>
+<ul>
+<li>reconhecem promotores de genes específicos</li>
+<li>podem ligar pequenas moléculas sinalizadoras ou sofrer modificações pós-traducionais</li>
+<li>a afinidade da proteína pelo DNA é alterada pela ligação de ligante ou modificações pós-traducionais</li>
+<li>permite a expressão de genes específicos em resposta a sinais no ambiente</li>
+</ul></li>
+</ul>
+</section>
+<section id="regulação-por-fatores-de-especificidade-como-as-subunidades-σ-da-rna-pol" class="slide level2 center">
+<h2>Regulação por fatores de especificidade como as subunidades σ da RNA Pol</h2>
+<ul>
+<li>Fatores de especificidade alteram a afinidade da RNA polimerase por certos promotores.</li>
+<li><strong>Exemplo: subunidade σ da RNA Pol de E. coli</strong>
+<ul>
+<li>A maioria dos promotores de <em>E. coli</em> é reconhecida por σ70.</li>
+<li>Esta subunidade pode ser substituída por um de seis fatores de especificidade adicionais.</li>
+<li>O choque térmico substituirá σ70 por σ32 e direcionará a RNA Pol para diferentes promotores.</li>
+</ul></li>
+</ul>
+</section>
+<section id="o-choque-térmico-induz-a-transcrição-de-novos-produtos-para-proteger-a-célula" class="slide level2 center">
+<h2>O choque térmico induz a transcrição de novos produtos para proteger a célula</h2>
+<ul>
+<li>Ocorre quando as bactérias são submetidas a estresse térmico</li>
+<li>A RNA Pol substitui σ70 por σ32</li>
+<li>Faz com que a RNA Pol se ligue a um conjunto diferente de promotores</li>
+</ul>
+<div style="text-align:center">
+<p>→ transcrição de novos produtos, incluindo chaperonas que mantêm as proteínas na conformação correta, mesmo no calor</p>
+</div>
+<p><a href="../imgs/cap28.image13.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img data-src="../imgs/cap28.image13.jpg"></a></p>
+</section>
+<section id="efetores-de-pequenas-moléculas-podem-regular-ativadores-e-repressores" class="slide level2 center">
+<h2>Efetores de pequenas moléculas podem regular ativadores e repressores</h2>
+<ul>
+<li><strong>Repressores</strong> reduzem as interações RNA Pol-promotor ou bloqueiam a polimerase.
+<ul>
+<li>ligam-se a sequências operadoras no DNA</li>
+<li>geralmente perto de um promotor em bactérias, mas mais distantes em muitos eucariotos</li>
+</ul></li>
+<li><strong>Efetores</strong> podem se ligar ao repressor e induzir uma mudança conformacional.
+<ul>
+<li>a mudança pode aumentar ou diminuir a afinidade do repressor pelo operador e assim pode aumentar ou diminuir a transcrição</li>
+</ul></li>
+</ul>
+</section>
+<section id="ativadores-melhoram-os-contatos-entre-a-rna-polimerase-e-o-promotor" class="slide level2 center">
+<h2>Ativadores melhoram os contatos entre a RNA polimerase e o promotor</h2>
+<ul>
+<li>Os sítios de ligação no DNA para ativadores são chamados de <em>enhancers</em>.</li>
+<li>Em bactérias, os <em>enhancers</em> são geralmente adjacentes ao promotor.
+<ul>
+<li>frequentemente adjacentes a promotores que são “fracos” (ligam a RNA polimerase fracamente), então o ativador é necessário</li>
+</ul></li>
+<li>Em eucariotos, os <em>enhancers</em> podem estar muito distantes do promotor.</li>
+</ul>
+</section>
+<section id="regulação-negativa" class="slide level2 center">
+<h2>Regulação negativa</h2>
+<ul>
+<li>A regulação negativa envolve repressores.
+<ul>
+<li><strong>Exemplo:</strong> O repressor se liga ao DNA e desliga a transcrição.</li>
+<li><strong>Alternativa:</strong> O sinal faz o repressor se dissociar do DNA; transcrição induzida.</li>
+</ul></li>
+</ul>
+<div class="callout callout-important callout-style-simple">
+<div class="callout-body">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-content">
+<p>Apesar dos efeitos opostos na transcrição, ambos são regulação negativa.</p>
+</div>
+</div>
+</div>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image11.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img data-src="../imgs/cap28.image11.jpg"></a></p>
+</div><div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image02.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img data-src="../imgs/cap28.image02.jpg"></a></p>
+</div></div>
+</section>
+<section id="regulação-positiva" class="slide level2 center">
+<h2>Regulação positiva</h2>
+<ul>
+<li>A regulação positiva envolve ativadores, que aumentam a atividade da RNA polimerase.</li>
+<li>Os sítios de ligação de ativadores estão perto de promotores que ligam fracamente a RNA Pol ou não se ligam de forma alguma.
+<ul>
+<li>Pode permanecer ligado até que uma molécula sinalize a dissociação.</li>
+<li>Alternativamente, o ativador pode se ligar apenas quando sinalizado.</li>
+</ul></li>
+</ul>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image10.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img data-src="../imgs/cap28.image10.jpg"></a></p>
+</div><div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image06.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img data-src="../imgs/cap28.image06.jpg"></a></p>
+</div></div>
+</section>
+<section id="o-looping-do-dna-permite-que-enhancers-eucarióticos-fiquem-longe-dos-promotores" class="slide level2 center">
+<h2>O looping do DNA permite que enhancers eucarióticos fiquem longe dos promotores</h2>
+<ul>
+<li>Ativadores podem influenciar a transcrição em promotores a milhares de pb de distância via formação de alças de DNA.</li>
+<li>O <em>looping</em> pode ser facilitado por proteínas reguladoras arquiteturais.</li>
+<li>Co-ativadores podem mediar a ligação ligando-se tanto ao ativador quanto à RNA polimerase.</li>
+</ul>
+<p><a href="../imgs/cap28.image05.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img data-src="../imgs/cap28.image05.jpg"></a></p>
+</section>
+<section id="muitos-genes-bacterianos-são-transcritos-e-regulados-juntos-em-um-operon" class="slide level2 center">
+<h2>Muitos genes bacterianos são transcritos e regulados juntos em um operon</h2>
+<ul>
+<li>Um operon é um aglomerado de genes compartilhando um promotor e sequências reguladoras.</li>
+<li>Os genes são transcritos juntos, então os mRNAs são vários genes representados em um mRNA (policistrônico).</li>
+<li><strong>Primeiro exemplo:</strong> o operon <em>lac</em></li>
+</ul>
+<p><a href="../imgs/cap28.image04.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img data-src="../imgs/cap28.image04.jpg"></a></p>
+</section>
+<section id="o-operon-lac-revela-muitos-princípios-da-regulação-gênica" class="slide level2 center">
+<h2>O operon lac revela muitos princípios da regulação gênica</h2>
+<ul>
+<li>Trabalho de Jacob e Monod − 1960</li>
+<li>Mostra como três genes para o metabolismo da lactose são regulados juntos como um operon:
+<ul>
+<li><strong>β-galactosidase (<em>lacZ</em>):</strong> cliva a lactose para produzir glicose e galactose</li>
+<li><strong>lactose permease (galactosídeo permease; <em>lacY</em>):</strong> transporta lactose para a célula</li>
+<li><strong>tiogalactosídeo transacetilase (<em>lacA</em>)</strong></li>
+</ul></li>
+<li>Dependem de regulação negativa via um repressor.</li>
+</ul>
+</section>
+<section id="metabolismo-da-lactose-em-e.-coli" class="slide level2 center">
+<h2>Metabolismo da lactose em E. coli</h2>
+<ul>
+<li>Quando a glicose é abundante e a lactose está ausente, as células produzem apenas níveis muito baixos de enzimas para o metabolismo da lactose (transcrição reprimida).</li>
+<li>Se a glicose é escassa e as células são alimentadas com lactose, as células podem usá-la como fonte de energia.</li>
+<li>As células subitamente expressam os genes para as enzimas do metabolismo da lactose (a transcrição não é mais reprimida).</li>
+</ul>
+</section>
+<section id="metabolismo-da-lactose-em-e.-coli-1" class="slide level2 center">
+<h2>Metabolismo da lactose em E. coli</h2>
+<p><a href="../imgs/cap28.image08.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img data-src="../imgs/cap28.image08.jpg"></a></p>
+</section>
+<section id="inibindo-a-transcrição-do-operon-lac-via-uma-proteína-repressora" class="slide level2 center">
+<h2>Inibindo a transcrição do operon lac via uma proteína repressora</h2>
+<ul>
+<li>Um gene chamado <em>lacI</em> codifica um repressor chamado repressor Lac, que tem seu próprio promotor <span class="math inline">\(P_I\)</span> (transcrição independente das enzimas que regula).</li>
+<li>O repressor Lac se liga principalmente ao operador <span class="math inline">\(O_1\)</span> (adjacente ao promotor), ajudando a impedir que a RNA polimerase se ligue.</li>
+<li>O repressor também se liga a um dos dois operadores secundários (<span class="math inline">\(O_2\)</span> ou <span class="math inline">\(O_3\)</span>), com o DNA formando uma alça entre este operador secundário e <span class="math inline">\(O_1\)</span> (ver Fig. 28-8b).</li>
+<li>Reduz a transcrição, mas a transcrição ocorre a uma taxa baixa e basal, mesmo com o repressor ligado.</li>
+</ul>
+</section>
+<section id="estrutura-do-operon-lac" class="slide level2 center">
+<h2>Estrutura do operon lac</h2>
+<p><a href="../imgs/cap28.image03.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img data-src="../imgs/cap28.image03.jpg"></a></p>
+</section>
+<section id="repressor-lac-ligado-a-o1-e-o3-com-dna-formando-alça-entre-eles" class="slide level2 center">
+<h2>Repressor Lac ligado a O1 e O3 com DNA formando alça entre eles</h2>
+<p><a href="../imgs/cap28.image03.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img data-src="../imgs/cap28.image03.jpg"></a></p>
+</section>
+<section id="o-operon-lac-é-induzido-por-alolactose" class="slide level2 center">
+<h2>O operon lac é induzido por alolactose</h2>
+<ul>
+<li>A alolactose (um indutor) se liga ao repressor e faz com que ele se dissocie do operador.</li>
+<li>A β-galactosidase não apenas hidrolisa a lactose, mas também pode isomerizar a lactose em alolactose.</li>
+</ul>
+<div style="text-align:center">
+<p>[Alolactose] ↑ quando [Lactose] ↑</p>
+</div>
+<p><a href="../imgs/cap28.image14.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img data-src="../imgs/cap28.image14.png"></a></p>
+</section>
+<section id="o-operon-lac-é-governado-por-mais-do-que-a-ligação-do-repressor" class="slide level2 center">
+<h2>O operon lac é governado por mais do que a ligação do repressor</h2>
+<ul>
+<li>A disponibilidade de glicose governa a expressão dos genes digestores de lactose via <strong>repressão catabólica</strong>.</li>
+<li>Quando a glicose está presente, os genes da lactose são desligados.</li>
+<li>É mediada por cAMP e proteína receptora de cAMP (CRP ou CAP para proteína ativadora catabólica).</li>
+</ul>
+</section>
+<section id="quando-a-glicose-está-ausente-a-transcrição-do-operon-lac-é-estimulada-por-crp-camp" class="slide level2 center">
+<h2>Quando a glicose está ausente, a transcrição do operon lac é estimulada por CRP-cAMP</h2>
+<ul>
+<li>cAMP é produzido quando [glicose] está baixa e se liga perto do promotor.
+<ul>
+<li>estimula a transcrição 50 vezes e dobra o DNA</li>
+<li>o complexo aberto não se forma prontamente sem CRP-cAMP</li>
+</ul></li>
+<li>CRP-cAMP só tem este efeito quando o repressor Lac se dissociou.</li>
+</ul>
+<p><a href="../imgs/cap28.image12.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img data-src="../imgs/cap28.image12.jpg"></a></p>
+</section>
+<section id="quando-a-lactose-está-ausente" class="slide level2 center">
+<h2>Quando a lactose está ausente</h2>
+<ul>
+<li>Ocorre pouca ou nenhuma transcrição.</li>
+<li>Independentemente de [glicose] ser alta ou baixa, se a lactose está ausente → o repressor permanece ligado → nenhuma transcrição mesmo quando CRP-cAMP se liga.</li>
+</ul>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image15.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img data-src="../imgs/cap28.image15.jpg"></a></p>
+</div><div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image07.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-17"><img data-src="../imgs/cap28.image07.jpg"></a></p>
+</div></div>
+</section>
+<section id="quando-a-lactose-está-presente-a-transcrição-depende-do-nível-de-glicose" class="slide level2 center">
+<h2>Quando a lactose está presente, a transcrição depende do nível de glicose</h2>
+<ul>
+<li>O repressor se dissocia, mas a transcrição só é estimulada significativamente se o cAMP aumentar.</li>
+</ul>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image17.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-18"><img data-src="../imgs/cap28.image17.jpg"></a></p>
+</div><div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image23.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img data-src="../imgs/cap28.image23.jpg"></a></p>
+</div></div>
+</section>
+<section id="dois-requisitos-para-a-indução-mais-forte-do-operon-lac" class="slide level2 center">
+<h2>Dois requisitos para a indução mais forte do operon lac</h2>
+<ol type="1">
+<li><strong>A lactose deve estar presente</strong> para formar alolactose, ligar-se ao repressor e fazer com que ele se dissocie do operador (reduzindo a repressão).</li>
+<li><strong>[Glicose] deve estar baixa</strong> para que o cAMP possa aumentar, ligar-se ao CRP, e o complexo possa se ligar perto do promotor (causando ativação).</li>
+</ol>
+</section>
+<section id="efeitos-combinados-de-glicose-e-lactose-no-operon-lac" class="slide level2 center">
+<h2>Efeitos combinados de glicose e lactose no operon lac</h2>
+<ul>
+<li>Quando a lactose está baixa, o repressor está ligado → <strong>inibição</strong></li>
+<li>Quando a lactose está alta, o repressor se dissocia → <strong>permitindo a transcrição</strong></li>
+<li>Quando a glicose está alta, o CRP não está ligado → <strong>a transcrição é atenuada</strong></li>
+<li>Quando a glicose está baixa, o cAMP está alto e o CRP está ligado → <strong>ativação</strong></li>
+</ul>
+</section>
+<section id="motivos-de-ligação-proteína-dna" class="slide level2 center">
+<h2>Motivos de ligação proteína-DNA</h2>
+<ul>
+<li>Alguns arranjos proteicos são usados em milhares de diferentes proteínas reguladoras e são, portanto, chamados de <strong>motivos</strong>:
+<ul>
+<li>hélice-volta-hélice (usado pelo repressor Lac)</li>
+<li>dedo de zinco</li>
+<li>zíper de leucina</li>
+<li>entre outros</li>
+</ul></li>
+</ul>
+</section>
+<section id="o-motivo-hélice-volta-hélice-é-comum-em-proteínas-de-ligação-ao-dna" class="slide level2 center">
+<h2>O motivo hélice-volta-hélice é comum em proteínas de ligação ao DNA</h2>
+<ul>
+<li>~20 aa: uma α-hélice para reconhecimento do DNA (vermelha no próximo slide), seguida de uma volta β e outra α-hélice</li>
+<li>Ligação específica de sequência devido a contatos específicos entre a hélice de reconhecimento e o sulco maior</li>
+<li>Quatro motivos hélice-volta-hélice de ligação ao DNA (cinza) no repressor Lac</li>
+</ul>
+</section>
+<section id="motivo-hélice-volta-hélice" class="slide level2 center">
+<h2>Motivo hélice-volta-hélice</h2>
+<p><a href="../imgs/cap28.image21.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-20"><img data-src="../imgs/cap28.image21.jpg"></a></p>
+</section>
+<section id="o-motivo-dedo-de-zinco-é-comum-em-fatores-de-transcrição-eucarióticos" class="slide level2 center">
+<h2>O motivo dedo de zinco é comum em fatores de transcrição eucarióticos</h2>
+<ul>
+<li>~30 aa; a porção “dedo” é uma alça peptídica cruzada por <span class="math inline">\(\text{Zn}^{2+}\)</span></li>
+<li><span class="math inline">\(\text{Zn}^{2+}\)</span> geralmente coordenado por 4 Cys, ou 2 Cys e 2 His</li>
+<li>Interagem com DNA ou RNA</li>
+<li>A ligação é fraca, então vários dedos de zinco frequentemente atuam em tandem (podendo variar de específica de sequência a aleatória).</li>
+</ul>
+</section>
+<section id="dedos-de-zinco" class="slide level2 center">
+<h2>Dedos de zinco</h2>
+<p><a href="../imgs/cap28.image16.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-21"><img data-src="../imgs/cap28.image16.jpg"></a></p>
+</section>
+<section id="o-motivo-zíper-de-leucina" class="slide level2 center">
+<h2>O motivo zíper de leucina</h2>
+<ul>
+<li>Dímero de duas α-hélices anfipáticas mais um domínio de ligação ao DNA</li>
+<li>Cada hélice é hidrofóbica em um lado (contato entre os dois monômeros) e hidrofílica no outro.</li>
+<li>Aproximadamente a cada sétimo resíduo nas hélices é Leu, formando uma bobina enrolada (<em>coiled coil</em>).</li>
+<li>O domínio de ligação ao DNA tem resíduos básicos (Lys, Arg) para interagir com o DNA polianiônico.</li>
+</ul>
+<p><a href="../imgs/cap28.image20.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-22"><img data-src="../imgs/cap28.image20.jpg"></a></p>
+</section>
+<section id="estrutura-de-um-zíper-de-leucina-gcn4-de-levedura" class="slide level2 center">
+<h2>Estrutura de um zíper de leucina: GCN4 de levedura</h2>
+<p><a href="../imgs/cap28.image20.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-23"><img data-src="../imgs/cap28.image20.jpg"></a></p>
+</section>
+<section id="a-regulação-gênica-eucariótica-depende-do-controle-combinatório" class="slide level2 center">
+<h2>A regulação gênica eucariótica depende do controle combinatório</h2>
+<ul>
+<li>Em levedura, existem apenas 300 fatores de transcrição para milhares de genes.</li>
+<li>Os fatores de transcrição se combinam e se alternam; diferentes combinações regulam diferentes genes.</li>
+<li>A regulação gênica eucariótica depende de interações proteína-proteína.</li>
+</ul>
+</section>
+<section id="domínio-de-ligação-ao-rna-eucariótico" class="slide level2 center">
+<h2>Domínio de ligação ao RNA eucariótico</h2>
+<ul>
+<li><strong>Motivos de reconhecimento de RNA (RRMs):</strong> 90−100 aminoácidos — folha β antiparalela de quatro fitas com duas α-hélices</li>
+<li>Encontrados em ativadores gênicos e se ligam tanto a DNA quanto a RNA:
+<ul>
+<li>A ligação ao DNA induz a transcrição.</li>
+<li>A ligação a lncRNAs (RNAs longos não codificantes) força as proteínas a competir com o DNA pela ligação, diminuindo assim a transcrição gênica.</li>
+</ul></li>
+<li>Podem se ligar a mRNA, rRNA ou outros ncRNAs, ocorrendo em proteínas reguladoras de DNA ou exclusivas de RNA.</li>
+</ul>
+</section>
+<section id="rrm-eucariótico-ligando-se-a-dna-e-rna" class="slide level2 center">
+<h2>RRM eucariótico ligando-se a DNA e RNA</h2>
+<p><a href="../imgs/cap28.image22.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-24"><img data-src="../imgs/cap28.image22.jpg"></a></p>
+</section>
+<section id="biossíntese-de-aminoácidos-regulada-por-atenuação-transcricional" class="slide level2 center">
+<h2>Biossíntese de aminoácidos regulada por atenuação transcricional</h2>
+<ul>
+<li>Operons bacterianos também são encontrados para vias biossintéticas.</li>
+<li>O <strong>operon <em>trp</em></strong> é regulado por atenuação da transcrição: a transcrição começa, mas é interrompida por um sinal de parada (atenuador).</li>
+<li>Depende do fato de que, em bactérias, a transcrição e a tradução podem prosseguir simultaneamente.</li>
+<li>A sequência atenuadora está na região 5’ de uma sequência líder e pode fazer o ribossomo estagnar.</li>
+</ul>
+</section>
+<section id="papel-do-atenuador" class="slide level2 center">
+<h2>Papel do atenuador</h2>
+<ul>
+<li>O atenuador (roxo, próximo slide), que é parte do líder (azul claro), determina:
+<ul>
+<li>se a transcrição será atenuada no final do líder; ou</li>
+<li>se a transcrição continuará nos genes para a síntese de Trp.</li>
+</ul></li>
+</ul>
+</section>
+<section id="o-operon-trp" class="slide level2 center">
+<h2>O operon trp</h2>
+<p><a href="../imgs/cap28.image27.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-25"><img data-src="../imgs/cap28.image27.jpg"></a></p>
+</section>
+<section id="a-região-líder-pode-formar-diferentes-estruturas-em-grampo" class="slide level2 center">
+<h2>A região líder pode formar diferentes estruturas em grampo</h2>
+<ul>
+<li>O líder tem 162 nucleotídeos de comprimento e inclui os segmentos 1−4:
+<ul>
+<li>Se os <strong>segmentos 3 e 4</strong> formarem pares de bases, formam uma estrutura em grampo que é o sinal de atenuação.</li>
+<li>Se os <strong>segmentos 2 e 3</strong> formarem pares de bases, a transcrição prossegue e as enzimas sintéticas de <em>trp</em> são produzidas (sem atenuação).</li>
+</ul></li>
+</ul>
+</section>
+<section id="os-quatro-segmentos-da-região-líder-de-trp" class="slide level2 center">
+<h2>Os quatro segmentos da região líder de Trp</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image18.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-26"><img data-src="../imgs/cap28.image18.jpg"></a></p>
+</div><div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image19.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-27"><img data-src="../imgs/cap28.image19.jpg"></a></p>
+</div></div>
+</section>
+<section id="o-par-34-atenuador-e-o-par-23" class="slide level2 center">
+<h2>O par 3–4 (atenuador) e o par 2–3</h2>
+<p><a href="../imgs/cap28.image25.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-28"><img data-src="../imgs/cap28.image25.jpg"></a></p>
+</section>
+<section id="operon-trp-quando-a-síntese-de-trp-não-é-necessária-trnatrp-está-alto" class="slide level2 center">
+<h2>Operon trp quando a síntese de Trp não é necessária (tRNATrp está alto)</h2>
+<p><a href="../imgs/cap28.image19.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-29"><img data-src="../imgs/cap28.image19.jpg"></a></p>
+</section>
+<section id="operon-trp-quando-os-níveis-de-trp-estão-baixos-trnatrp-não-abundante-e-a-síntese-de-trp-é-necessária" class="slide level2 center">
+<h2>Operon trp quando os níveis de Trp estão baixos, tRNATrp não abundante, e a síntese de Trp é necessária</h2>
+<p><a href="../imgs/cap28.image19.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-30"><img data-src="../imgs/cap28.image19.jpg"></a></p>
+</section>
+<section id="uma-proteína-repressora-também-regula-a-transcrição-de-trp" class="slide level2 center">
+<h2>Uma proteína repressora também regula a transcrição de TRP</h2>
+<ul>
+<li>O operon <em>trp</em> também tem um repressor homodimérico que se liga ao DNA na presença de triptofano.</li>
+<li>Quando Trp é abundante, ele se liga ao repressor, faz com que ele se ligue ao operador (via motivos hélice-volta-hélice no sulco maior) e retarda a expressão dos genes para a síntese de Trp.</li>
+</ul>
+</section>
+<section id="regulação-da-resposta-sos" class="slide level2 center">
+<h2>Regulação da resposta SOS</h2>
+<ul>
+<li><strong>Resposta SOS:</strong> resposta a dano extenso ao DNA que resulta em parada do ciclo celular e ativação de sistemas de reparo.</li>
+<li>Normalmente, os genes SOS são reprimidos pelo <strong>repressor LexA</strong>, que se liga a operadores em vários genes.</li>
+<li>O DNA danificado produz fitas simples (ssDNA), que são ligadas pela proteína <strong>RecA</strong> (ou Rad51 em eucariotos).</li>
+<li>RecA atua como co-protease, ligando-se a LexA e fazendo com que ele se autocliva e se dissocie do DNA.</li>
+</ul>
+</section>
+<section id="regulação-da-resposta-sos-em-e.-coli" class="slide level2 center">
+<h2>Regulação da resposta SOS em E. coli</h2>
+<p><a href="../imgs/cap28.image26.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-31"><img data-src="../imgs/cap28.image26.jpg"></a></p>
+</section>
+<section id="a-síntese-de-proteínas-ribossômicas-e-rrna-é-controlada-na-tradução" class="slide level2 center">
+<h2>A síntese de proteínas ribossômicas e rRNA é controlada na tradução</h2>
+<ul>
+<li>Quando as bactérias precisam de mais proteína (como no crescimento celular), elas produzem mais ribossomos.</li>
+<li>A síntese de ribossomos consome energia e recursos, então é altamente regulada.</li>
+<li>Os operons de proteínas ribossômicas (r-proteínas) são regulados via <em>feedback</em> traducional (próximo slide).</li>
+</ul>
+</section>
+<section id="mecanismo-de-feedback-traducional" class="slide level2 center">
+<h2>Mecanismo de feedback traducional</h2>
+<ul>
+<li>Cada operon para uma r-proteína codifica um repressor traducional que se liga ao mRNA e bloqueia a tradução.</li>
+<li>O repressor tem maior afinidade pelo rRNA do que pelo mRNA.</li>
+<li>Assim, a tradução é reprimida apenas quando a síntese de r-proteínas excede o nível necessário para produzir ribossomos.</li>
+</ul>
+</section>
+<section id="a-síntese-de-rrna-também-é-regulada-pela-disponibilidade-de-aminoácidos" class="slide level2 center">
+<h2>A síntese de rRNA também é regulada pela disponibilidade de aminoácidos</h2>
+<ul>
+<li>A <strong>resposta estringente</strong> ocorre quando as concentrações de aminoácidos estão baixas.</li>
+<li>A falta de aa produz tRNA descarregado, que se liga ao sítio A ribossômico.</li>
+<li>Isso desencadeia uma cascata que começa com a ligação do fator estringente (<strong>RelA</strong>) ao ribossomo.</li>
+</ul>
+</section>
+<section id="o-fator-estringente-catalisa-a-formação-de-um-mensageiro-incomum-baseado-em-guanosina" class="slide level2 center">
+<h2>O fator estringente catalisa a formação de um mensageiro incomum baseado em guanosina</h2>
+<ul>
+<li>O fator estringente catalisa a formação do nucleotídeo <strong>guanosina tetrafosfato (ppGpp)</strong> pela adição de pirofosfato à extremidade 3’ do GTP, seguida da clivagem de um fosfato por uma fosforilase.</li>
+<li>A ligação de ppGpp à RNA polimerase reduz a síntese de rRNA.</li>
+</ul>
+</section>
+<section id="resposta-estringente-em-e.-coli" class="slide level2 center">
+<h2>Resposta estringente em E. coli</h2>
+<p><a href="../imgs/cap28.image41.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-32"><img data-src="../imgs/cap28.image41.jpg"></a></p>
+</section>
+<section id="alguns-rnas-participam-da-regulação" class="slide level2 center">
+<h2>Alguns RNAs participam da regulação</h2>
+<ul>
+<li><strong>Regulação <em>Cis</em>:</strong> uma molécula afeta sua própria função.</li>
+<li><strong>Regulação <em>Trans</em>:</strong> uma molécula é afetada por outra molécula separada.</li>
+<li><strong>Exemplo:</strong> mRNA do gene <em>rpoS</em> (fator sigma da RNA polimerase) que codifica <span class="math inline">\(\sigma^S\)</span>, usado por <em>E. coli</em> em condições de estresse (como inanição) para transcrever genes de resposta ao estresse.</li>
+</ul>
+</section>
+<section id="srnas-trans-atuantes-facilitam-a-tradução-do-mrna-de-σs" class="slide level2 center">
+<h2>sRNAs trans-atuantes facilitam a tradução do mRNA de σS</h2>
+<ul>
+<li>O mRNA de <span class="math inline">\(\sigma^S\)</span> está presente em níveis baixos, mas não é traduzido devido a uma estrutura em grampo que inibe sua ligação aos ribossomos.</li>
+<li>Pequenos RNAs (<strong>sRNAs</strong>, como DsrA e RprA) se ligam a este mRNA e inibem a formação do grampo.</li>
+<li>As interações sRNA-mRNA são facilitadas por uma proteína chaperona chamada <strong>Hfq</strong>.</li>
+</ul>
+</section>
+<section id="regulação-da-função-do-mrna-bacteriano-em-trans-por-srna" class="slide level2 center">
+<h2>Regulação da função do mRNA bacteriano em trans por sRNA</h2>
+<p><a href="../imgs/cap28.image24.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-33"><img data-src="../imgs/cap28.image24.jpg"></a></p>
+</section>
+<section id="ativação-da-tradução-bacteriana-por-pequenas-moléculas-de-rna" class="slide level2 center">
+<h2>Ativação da tradução bacteriana por pequenas moléculas de RNA</h2>
+<ul>
+<li>A sequência Shine−Dalgarno de ligação ao ribossomo é sequestrada em uma estrutura em haste-alça no mRNA.</li>
+<li>Na presença da proteína Hfq, o pequeno RNA regulador <strong>DsrA</strong> se liga ao mRNA, abre a haste-alça e permite a ligação ao ribossomo, promovendo a tradução.</li>
+</ul>
+</section>
+<section id="inibição-da-tradução-bacteriana-por-pequenas-moléculas-de-rna" class="slide level2 center">
+<h2>Inibição da tradução bacteriana por pequenas moléculas de RNA</h2>
+<ul>
+<li>A sequência Shine−Dalgarno de ligação ao ribossomo é sequestrada em uma estrutura em haste-alça no mRNA.</li>
+<li>Na presença da proteína Hfq, o pequeno RNA regulador <strong>OxyS</strong> se liga ao mRNA e bloqueia o sítio de ligação do ribossomo, inibindo a tradução.</li>
+</ul>
+</section>
+<section id="regulação-cis-por-riboswitches" class="slide level2 center">
+<h2>Regulação Cis por riboswitches</h2>
+<ul>
+<li><strong>Riboswitch:</strong> domínio de um mRNA que pode ligar um ligante de pequena molécula.</li>
+<li>A ligação do ligante afeta a conformação do mRNA e sua atividade.</li>
+<li>Permitem que o mRNA participe de sua própria regulação e responda a mudanças nas concentrações do ligante.</li>
+</ul>
+<p><a href="../imgs/cap28.image29.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-34"><img data-src="../imgs/cap28.image29.jpg"></a></p>
+</section>
+<section id="riboswitches-são-uma-área-de-pesquisa-em-desenvolvimento" class="slide level2 center">
+<h2>Riboswitches são uma área de pesquisa em desenvolvimento</h2>
+<ul>
+<li>Respondem a muitas coenzimas, metabólitos e íons.</li>
+<li>Também são encontrados em íntrons eucarióticos e parecem regular o <em>splicing</em>.</li>
+<li>Alguns <em>riboswitches</em> são exclusivos de bactérias e constituem alvos promissores para novos antibióticos.</li>
+</ul>
+</section>
+<section id="regulação-por-recombinação-gênica" class="slide level2 center">
+<h2>Regulação por recombinação gênica</h2>
+<ul>
+<li>Processos podem remover promotores em relação à sequência codificante ou inverter segmentos de DNA para alterar a expressão.</li>
+<li><strong>Exemplo: Genes de flagelina em <em>Salmonella</em> (variação de fase)</strong>
+<ul>
+<li>Em uma orientação, <em>fljB</em> é expresso juntamente com um repressor para o gene <em>fljC</em>.</li>
+<li>Na orientação invertida, apenas <em>fljC</em> é expresso.</li>
+</ul></li>
+</ul>
+<p><a href="../imgs/cap28.image35.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-35"><img data-src="../imgs/cap28.image35.jpg"></a></p>
+</section>
+<section id="variação-de-fase-regulação-dos-genes-de-flagelina" class="slide level2 center">
+<h2>Variação de fase – Regulação dos genes de flagelina</h2>
+<p><a href="../imgs/cap28.image34.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-36"><img data-src="../imgs/cap28.image34.jpg"></a></p>
+</section>
+<section id="tabela-28-1-exemplos-de-regulação-gênica-por-recombinação" class="slide level2 smaller center">
+<h2>TABELA 28-1 — Exemplos de regulação gênica por recombinação</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Sistema</th>
+<th style="text-align: left;">Recombinase / sítio</th>
+<th style="text-align: left;">Tipo de recombinação</th>
+<th style="text-align: left;">Função</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Variação de fase (<em>Salmonella</em>)</td>
+<td style="text-align: left;">Hin / <em>hix</em></td>
+<td style="text-align: left;">Específica de sítio</td>
+<td style="text-align: left;">Expressão alternativa de dois genes de flagelina permite evasão da resposta imune do hospedeiro.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Faixa de hospedeiro (bacteriófago μ)</td>
+<td style="text-align: left;">Gin / <em>gix</em></td>
+<td style="text-align: left;">Específica de sítio</td>
+<td style="text-align: left;">Expressão alternativa de dois conjuntos de genes de fibra da cauda afeta a faixa de hospedeiro.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Troca de tipo de acasalamento (levedura)</td>
+<td style="text-align: left;">Endonuclease HO, RAD52 / <em>MAT</em></td>
+<td style="text-align: left;">Conversão gênica não recíprocaa</td>
+<td style="text-align: left;">Expressão alternativa de dois tipos de acasalamento de levedura (<strong>a</strong> e <strong>α</strong>) cria células que podem acasalar e sofrer meiose.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Variação antigênica (tripanossomos)b</td>
+<td style="text-align: left;">Varia</td>
+<td style="text-align: left;">Conversão gênica não recíprocaa</td>
+<td style="text-align: left;">Expressão sucessiva de diferentes glicoproteínas variáveis de superfície (VSGs) permite evasão imune.</td>
+</tr>
+</tbody>
+</table>
+<p><small>aNa conversão gênica não recíproca, a informação genética é movida de uma parte silenciosa do genoma para um locus de expressão (semelhante à transposição replicativa, ver Fig. 25-42).</small></p>
+<p><small>bOs tripanossomos causam a doença do sono africana e podem alternar entre mais de 100 formas diferentes de VSG, impedindo uma defesa imune eficaz do hospedeiro.</small></p>
+</section>
+<section id="características-da-regulação-gênica-eucariótica" class="slide level2 center">
+<h2>Características da regulação gênica eucariótica</h2>
+<ul>
+<li>O acesso dos promotores eucarióticos à RNA polimerase é impedido pela estrutura da cromatina, exigindo <strong>remodelação da cromatina</strong>.</li>
+<li>Mecanismos de <strong>regulação positiva</strong> predominam e são necessários até mesmo para um nível basal de expressão gênica.</li>
+<li>A expressão gênica eucariótica requer um conjunto complexo de proteínas reguladoras e co-ativadoras.</li>
+</ul>
+</section>
+<section id="três-características-da-cromatina-transcricionalmente-ativa" class="slide level2 center">
+<h2>Três características da cromatina transcricionalmente ativa</h2>
+<ul>
+<li><strong>Eucromatina:</strong> cromatina menos condensada, distinguida da heterocromatina transcricionalmente inativa.</li>
+<li><strong>Remodelação da cromatina de genes transcricionalmente ativos:</strong>
+<ul>
+<li>nucleossomos reposicionados</li>
+<li>variantes de histonas</li>
+<li>modificações covalentes nos nucleossomos</li>
+</ul></li>
+</ul>
+</section>
+<section id="os-nucleossomos-podem-ser-reestruturados-por-complexos-proteicos-específicos" class="slide level2 center">
+<h2>Os nucleossomos podem ser reestruturados por complexos proteicos específicos</h2>
+<ul>
+<li><strong>Complexo SWI/SNF (SWItch/Sucrose NonFermentable):</strong> remodela a cromatina para espaçar irregularmente os nucleossomos e estimula a ligação de fatores de transcrição.</li>
+<li>Trabalha em conjunto com proteínas da <strong>família ISWI</strong> (<em>imitation switch</em>), promovendo alteração dependente de ATP no espaçamento entre nucleossomos.</li>
+</ul>
+</section>
+<section id="remodelação-de-nucleossomos" class="slide level2 center">
+<h2>Remodelação de nucleossomos</h2>
+<ul>
+<li>Células eucarióticas geralmente possuem 9−10 proteínas <strong>CHD</strong> (<em>chromodomain helicase DNA-binding</em>) agrupadas em três subfamílias especializadas.</li>
+<li><strong>Família INO80:</strong> atua na remodelação da cromatina e reparo do DNA.
+<ul>
+<li><strong>SWR1:</strong> promove troca de subunidades em nucleossomos induzindo variantes de histonas (ex.: H2A.Z em regiões transcricionalmente ativas).</li>
+</ul></li>
+</ul>
+</section>
+<section id="modificação-covalente-de-histonas" class="slide level2 center">
+<h2>Modificação covalente de histonas</h2>
+<ul>
+<li>Metilação</li>
+<li>Fosforilação</li>
+<li>Acetilação</li>
+<li>Ubiquitinação</li>
+<li>Sumoilação</li>
+</ul>
+<div class="callout callout-note callout-style-simple">
+<div class="callout-body">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-content">
+<p>Ocorrem principalmente nas caudas N-terminais das histonas que se projetam para o exterior da partícula do nucleossomo.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="a-modificação-de-histonas-altera-a-transcrição" class="slide level2 center">
+<h2>A modificação de histonas altera a transcrição</h2>
+<ul>
+<li>Permite o recrutamento de enzimas e fatores de transcrição.</li>
+<li>Metilação de Lys-4 e Lys-36 na histona H3 (e Arg de H3 e H4):
+<ul>
+<li>resulta em ativação transcricional</li>
+<li>recruta <strong>histonas acetiltransferases (HATs)</strong> que acetilam resíduos específicos de Lys</li>
+<li>revertida por <strong>histonas desacetilases (HDACs)</strong> que tornam a cromatina inativa</li>
+</ul></li>
+<li>A acetilação de Lys neutraliza cargas positivas, diminuindo a afinidade da histona pelo DNA.</li>
+</ul>
+</section>
+<section id="tabela-28-2-complexos-enzimáticos-que-catalisam-mudanças-estruturais-da-cromatina" class="slide level2 smaller scrollable center">
+<h2>TABELA 28-2 — Complexos enzimáticos que catalisam mudanças estruturais da cromatina</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Complexo enzimático</th>
+<th style="text-align: left;">Subunidades</th>
+<th style="text-align: left;">Fonte</th>
+<th style="text-align: left;">Atividades</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Movimento, substituição ou edição de histonas (dependentes de ATP)</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Família SWI/SNF</td>
+<td style="text-align: left;">8–17 (<span class="math inline">\(M_r &gt; 10^6\)</span>)</td>
+<td style="text-align: left;">Eucariotos</td>
+<td style="text-align: left;">Remodelação de nucleossomos; ativação transcricional</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Família ISWI</td>
+<td style="text-align: left;">2–4</td>
+<td style="text-align: left;">Eucariotos</td>
+<td style="text-align: left;">Remodelação de nucleossomos; repressão e ativação transcricional</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Família CHD</td>
+<td style="text-align: left;">1–10</td>
+<td style="text-align: left;">Eucariotos</td>
+<td style="text-align: left;">Remodelação e ejeção de nucleossomos para ativação; papéis repressivos</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Família INO80</td>
+<td style="text-align: left;">&gt;10</td>
+<td style="text-align: left;">Eucariotos</td>
+<td style="text-align: left;">Remodelação e ativação; SWR1 substitui H2A-H2B por H2A.Z-H2B</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Modificação de histonas</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">GCN5-ADA2-ADA3</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Levedura</td>
+<td style="text-align: left;">GCN5 possui atividade HAT tipo A</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SAGA / PCAF</td>
+<td style="text-align: left;">&gt;20</td>
+<td style="text-align: left;">Eucariotos</td>
+<td style="text-align: left;">Inclui GCN5-ADA2-ADA3; acetila H3, H2B e H2A.Z</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">NuA4</td>
+<td style="text-align: left;">≥12</td>
+<td style="text-align: left;">Eucariotos</td>
+<td style="text-align: left;">Componente Esa1 possui atividade HAT; acetila H4, H2A e H2A.Z</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Chaperonas de histonas (independentes de ATP)</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">HIRA</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Eucariotos</td>
+<td style="text-align: left;">Deposição da variante H3.3 durante a transcrição</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ideia-de-um-código-de-nucleossomos-ou-código-de-histonas" class="slide level2 center">
+<h2>Ideia de um “código de nucleossomos” ou “código de histonas”</h2>
+<ul>
+<li>Os genomas codificam instruções para o posicionamento preferencial dos nucleossomos em sequências específicas.</li>
+<li>As modificações covalentes ocorrem em padrões combinatórios específicos ao longo das caudas das histonas.</li>
+<li>Um <strong>código de histonas</strong> é lido por proteínas reguladoras para determinar o estado transcricional da cromatina.</li>
+</ul>
+</section>
+<section id="regulação-positiva-de-promotores-eucarióticos" class="slide level2 center">
+<h2>Regulação positiva de promotores eucarióticos</h2>
+<ul>
+<li>A transcrição gênica eucariótica depende fundamentalmente de proteínas ativadoras, e não da afinidade basal da RNA Pol II pelo promotor.</li>
+<li>A maioria dos promotores é inacessível na cromatina condensada, tornando os repressores proteicos amplamente redundantes.</li>
+<li>O controle combinatório fornece regulação positiva precisa; a regulação negativa frequentemente envolve lncRNAs.</li>
+</ul>
+</section>
+<section id="a-rna-polimerase-ii-requer-cinco-tipos-de-proteínas" class="slide level2 center">
+<h2>A RNA polimerase II requer cinco tipos de proteínas</h2>
+<ol type="1">
+<li><strong>Ativadores de transcrição (<em>enhancers</em>):</strong> ligam-se a sequências ativadoras a montante (UASs)</li>
+<li><strong>Reguladores arquiteturais:</strong> facilitam o <em>looping</em> do DNA</li>
+<li><strong>Proteínas de modificação/remodelação da cromatina</strong></li>
+<li><strong>Co-ativadores:</strong> agem indiretamente via interações proteína-proteína</li>
+<li><strong>Fatores de transcrição basais (gerais)</strong></li>
+</ol>
+</section>
+<section id="as-proteínas-enhancer-são-diversas" class="slide level2 center">
+<h2>As proteínas enhancer são diversas</h2>
+<ul>
+<li>Podem se ligar a milhares de nucleotídeos de distância da caixa TATA do promotor.</li>
+<li>Possuem domínios distintos de ligação ao DNA, de ligação a proteínas e/ou de ligação a moléculas sinalizadoras.</li>
+<li>Alguns ativadores regulam poucos genes específicos; outros regulam centenas de genes coordenadamente.</li>
+</ul>
+</section>
+<section id="reguladores-arquiteturais-regulam-o-looping" class="slide level2 center">
+<h2>Reguladores arquiteturais regulam o looping</h2>
+<ul>
+<li>O <em>looping</em> do DNA permite que <em>enhancers</em> distantes modulem a montagem do complexo de transcrição nos promotores.</li>
+<li><strong>Exemplo:</strong> proteínas do grupo de alta mobilidade (<strong>HMG</strong>), que dobram o DNA e desempenham múltiplas funções arquiteturais.</li>
+</ul>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image32.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-37"><img data-src="../imgs/cap28.image32.jpg"></a></p>
+</div><div class="column" style="width:50%;">
+<p><a href="../imgs/cap28.image36.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-38"><img data-src="../imgs/cap28.image36.jpg"></a></p>
+</div></div>
+</section>
+<section id="co-ativadores-auxiliam-a-rna-polimerase" class="slide level2 center">
+<h2>Co-ativadores auxiliam a RNA polimerase</h2>
+<ul>
+<li>O <strong>complexo Mediator</strong> se liga ao domínio carboxi-terminal (CTD) da RNA Pol II, sendo necessário tanto para a transcrição basal quanto regulada e fornecendo superfície de montagem para outros complexos.</li>
+<li>A <strong>proteína de ligação à TATA (TBP)</strong> é o primeiro componente do complexo de pré-iniciação (PIC) a se ligar na caixa TATA do promotor.</li>
+</ul>
+<p><a href="../imgs/cap28.image33.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-39"><img data-src="../imgs/cap28.image33.jpg"></a></p>
+</section>
+<section id="detalhes-da-regulação-eucariótica-que-estão-emergindo" class="slide level2 center">
+<h2>Detalhes da regulação eucariótica que estão emergindo</h2>
+<ul>
+<li>A ligação de ativadores desencadeia o recrutamento da RNA Pol II em muitos promotores.</li>
+<li>A ligação de um ativador facilita a ligação cooperativa de ativadores adicionais em uma ordem sequencial regular.</li>
+<li>As histonas são deslocadas e modificadas coordenadamente à medida que os ativadores se ligam.</li>
+</ul>
+</section>
+<section id="metabolismo-da-galactose-em-levedura" class="slide level2 center">
+<h2>Metabolismo da galactose em levedura</h2>
+<ul>
+<li>Os genes para importar e metabolizar galactose (<em>GAL</em>) estão distribuídos por vários cromossomos, mas compartilham promotores semelhantes:
+<ul>
+<li>Caixa TATA, sequências Inr e sequência ativadora a montante (<span class="math inline">\(\text{UAS}_G\)</span>) reconhecida pela proteína <strong>Gal4 (Gal4p)</strong>.</li>
+</ul></li>
+</ul>
+</section>
+<section id="todos-os-genes-gal-são-regulados-por-um-conjunto-comum-de-proteínas" class="slide level2 center">
+<h2>Todos os genes GAL são regulados por um conjunto comum de proteínas</h2>
+<ul>
+<li>Na presença de galactose, ela se liga a <strong>Gal3p</strong>, que forma um complexo com <strong>Gal80p</strong>, liberando <strong>Gal4p</strong> para atuar como ativador transcricional.</li>
+<li>Gal4p recruta os complexos SWI/SNF, SAGA e Mediator para abrir a cromatina e ativar a transcrição.</li>
+</ul>
+</section>
+<section id="tabela-28-3-genes-do-metabolismo-da-galactose-em-levedura" class="slide level2 smaller center">
+<h2>TABELA 28-3 — Genes do metabolismo da galactose em levedura</h2>
+<table class="caption-top" style="width:100%;">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Gene</th>
+<th style="text-align: left;">Função da proteína</th>
+<th style="text-align: left;">Cromossomo</th>
+<th style="text-align: left;">Resíduos</th>
+<th style="text-align: left;">Glicose</th>
+<th style="text-align: left;">Glicerol</th>
+<th style="text-align: left;">Galactose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Genes regulados</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>GAL1</em></td>
+<td style="text-align: left;">Galactoquinase</td>
+<td style="text-align: left;">II</td>
+<td style="text-align: left;">528</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">+++</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>GAL2</em></td>
+<td style="text-align: left;">Galactose permease</td>
+<td style="text-align: left;">XII</td>
+<td style="text-align: left;">574</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">+++</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>PGM2</em></td>
+<td style="text-align: left;">Fosfoglucomutase</td>
+<td style="text-align: left;">XIII</td>
+<td style="text-align: left;">569</td>
+<td style="text-align: left;">+</td>
+<td style="text-align: left;">+</td>
+<td style="text-align: left;">++</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>GAL7</em></td>
+<td style="text-align: left;">Galactose 1-fosfato uridililtransferase</td>
+<td style="text-align: left;">II</td>
+<td style="text-align: left;">365</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">+++</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>GAL10</em></td>
+<td style="text-align: left;">UDP-glicose 4-epimerase</td>
+<td style="text-align: left;">II</td>
+<td style="text-align: left;">699</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">+++</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>MEL1</em></td>
+<td style="text-align: left;">α-Galactosidase</td>
+<td style="text-align: left;">II</td>
+<td style="text-align: left;">453</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">+</td>
+<td style="text-align: left;">++</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Genes reguladores</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>GAL3</em></td>
+<td style="text-align: left;">Indutor</td>
+<td style="text-align: left;">IV</td>
+<td style="text-align: left;">520</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">+</td>
+<td style="text-align: left;">++</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>GAL4</em></td>
+<td style="text-align: left;">Ativador transcricional</td>
+<td style="text-align: left;">XVI</td>
+<td style="text-align: left;">881</td>
+<td style="text-align: left;">+/–</td>
+<td style="text-align: left;">+</td>
+<td style="text-align: left;">+</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>GAL80</em></td>
+<td style="text-align: left;">Inibidor transcricional</td>
+<td style="text-align: left;">XIII</td>
+<td style="text-align: left;">435</td>
+<td style="text-align: left;">+</td>
+<td style="text-align: left;">+</td>
+<td style="text-align: left;">++</td>
+</tr>
+</tbody>
+</table>
+<p><small>Fonte: R. Reece e A. Platt, Bioessays 19:1001, 1997.</small></p>
+</section>
+<section id="características-da-regulação-mediada-por-hormônios" class="slide level2 center">
+<h2>Características da regulação mediada por hormônios</h2>
+<ul>
+<li>O complexo hormônio-receptor se liga a regiões específicas do DNA chamadas <strong>elementos de resposta hormonal (HREs)</strong>.</li>
+<li>Os receptores nucleares possuem um domínio de ligação ao DNA com <strong>dedos de zinco</strong>.</li>
+<li>Possuem também uma região de ligação ao ligante no C-terminal altamente variável entre diferentes receptores.</li>
+</ul>
+</section>
+<section id="dois-tipos-de-receptores-hormonais-tipo-i" class="slide level2 center">
+<h2>Dois tipos de receptores hormonais (Tipo I)</h2>
+<ul>
+<li><strong>Tipo I monomérico (NR):</strong> receptores para hormônios sexuais e glicocorticoides
+<ul>
+<li>encontrados no citoplasma em complexo com <strong>Hsp70</strong></li>
+<li>quando o hormônio se liga, Hsp70 se dissocia, o receptor dimeriza e expõe o sinal de localização nuclear</li>
+<li>o complexo viaja para o núcleo para atuar como ativador transcricional</li>
+</ul></li>
+</ul>
+<p><a href="../imgs/cap28.image40.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-40"><img data-src="../imgs/cap28.image40.jpg"></a></p>
+</section>
+<section id="dois-tipos-de-receptores-hormonais-tipo-ii" class="slide level2 center">
+<h2>Dois tipos de receptores hormonais (Tipo II)</h2>
+<ul>
+<li><strong>Tipo II (inclui receptor de hormônio tireoidiano; TR):</strong>
+<ul>
+<li>encontrado no núcleo já ligado ao DNA (como heterodímero com o receptor retinoide X, <strong>RXR</strong>) e associado a um correpressor</li>
+<li>quando o hormônio se liga, o correpressor se dissocia e um co-ativador é recrutado, ativando a transcrição</li>
+</ul></li>
+</ul>
+<p><a href="../imgs/cap28.image38.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-41"><img data-src="../imgs/cap28.image38.jpg"></a></p>
+</section>
+<section id="a-expressão-gênica-eucariótica-também-é-regulada-por-hormônios-peptídicos" class="slide level2 center">
+<h2>A expressão gênica eucariótica também é regulada por hormônios peptídicos</h2>
+<ul>
+<li>Segundos mensageiros levam à ativação de fatores de transcrição.</li>
+<li><strong>Exemplo: via β-adrenérgica</strong>
+<ul>
+<li>↑ cAMP ativa a proteína quinase A (<strong>PKA</strong>).</li>
+<li>A PKA entra no núcleo e fosforila a proteína de ligação ao elemento de resposta ao cAMP (<strong>CREB</strong>).</li>
+<li>CREB fosforilada ativa a transcrição de genes voltados ao uso de combustíveis.</li>
+</ul></li>
+</ul>
+</section>
+<section id="quatro-mecanismos-de-regulação-da-tradução" class="slide level2 center">
+<h2>Quatro mecanismos de regulação da tradução</h2>
+<ol type="1">
+<li>Fosforilação de fatores de iniciação da tradução</li>
+<li>Repressores traducionais (tipicamente se ligam à UTR 3’)</li>
+<li>Disrupção das interações eIF4E e eIF4G</li>
+<li>Regulação mediada por RNA (silenciamento gênico)</li>
+</ol>
+</section>
+<section id="micro-rnas-previnem-a-tradução-do-mrna" class="slide level2 center">
+<h2>Micro-RNAs previnem a tradução do mRNA</h2>
+<ul>
+<li><strong>Micro-RNAs (miRNAs)</strong> silenciam genes ligando-se a mRNAs complementares:
+<ul>
+<li>podem levar à clivagem do mRNA ou bloquear sua tradução</li>
+<li>processados pelas endonucleases <strong>Drosha</strong> e <strong>Dicer</strong></li>
+</ul></li>
+<li>Alguns miRNAs são produzidos brevemente durante o desenvolvimento e são chamados de pequenos RNAs temporais (<strong>stRNAs</strong>).</li>
+</ul>
+</section>
+<section id="pesquisadores-podem-desligar-genes-artificialmente-via-interferência-de-rna" class="slide level2 center">
+<h2>Pesquisadores podem desligar genes artificialmente via interferência de RNA</h2>
+<ul>
+<li>Qualquer dsRNA correspondente a um mRNA introduzido em uma célula será clivado por <strong>Dicer</strong> em segmentos curtos chamados pequenos RNAs interferentes (<strong>siRNAs</strong>).</li>
+<li>Os siRNAs se incorporam ao complexo RISC e se ligam ao mRNA alvo para silenciar sua tradução (<strong>interferência de RNA — RNAi</strong>).</li>
+</ul>
+</section>
+<section id="silenciamento-gênico-por-interferência-de-rna" class="slide level2 center">
+<h2>Silenciamento gênico por interferência de RNA</h2>
+<p><a href="../imgs/cap28.image30.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-42"><img data-src="../imgs/cap28.image30.jpg"></a></p>
+</section>
+<section id="ncrnas-também-regulam-a-expressão-gênica" class="slide level2 center">
+<h2>ncRNAs também regulam a expressão gênica</h2>
+<ul>
+<li>Referidos como <strong>lncRNAs</strong> quando maiores que 200 nucleotídeos:
+<ul>
+<li><strong>HSR1:</strong> lncRNA (~600 nt) que interage com eEF1A para regular a tradução em células sob estresse térmico.</li>
+<li><strong>7SK:</strong> liga-se ao fator de elongação pTEFb da RNA Pol II para reprimir a elongação transcricional.</li>
+</ul></li>
+<li>O conhecimento sobre ncRNAs continua se expandindo rapidamente.</li>
+</ul>
+</section>
+<section id="proteínas-reguladoras-controlam-o-desenvolvimento" class="slide level2 center">
+<h2>Proteínas reguladoras controlam o desenvolvimento</h2>
+<ul>
+<li>O desenvolvimento embrionário requer coordenação e regulação intrincadas da expressão gênica.</li>
+<li>Mais genes são expressos durante o desenvolvimento inicial do que em tecidos adultos diferenciados:
+<ul>
+<li><em>Exemplo:</em> ouriço-do-mar expressa ~18.500 mRNAs diferentes no oócito versus ~6.000 mRNAs em um tecido diferenciado.</li>
+</ul></li>
+</ul>
+</section>
+<section id="proteínas-reguladoras-controlam-o-desenvolvimento-1" class="slide level2 center">
+<h2>Proteínas reguladoras controlam o desenvolvimento</h2>
+<ul>
+<li>A polaridade embrionária deve ser estabelecida (eixos anterior-posterior e dorsal-ventral).</li>
+<li>O corpo do embrião pode apresentar segmentos repetidos (<em>Drosophila</em>, metamerismo).</li>
+<li><strong>Morfógenos</strong> (proteínas que formam gradientes de concentração) determinam o destino celular.</li>
+<li>Genes maternos e zigóticos coordenam a segmentação adequada.</li>
+</ul>
+</section>
+<section id="genes-homeóticos-versus-maternos" class="slide level2 center">
+<h2>Genes homeóticos versus maternos</h2>
+<ul>
+<li><strong>Genes homeóticos:</strong> especificam o desenvolvimento de órgãos e apêndices em cada segmento corporal.
+<ul>
+<li><strong>Genes <em>Hox</em> (homeobox):</strong> contêm uma sequência conservada de 180 pb presente em todos esses genes.</li>
+</ul></li>
+<li><strong>Genes maternos:</strong> expressos em células nutridoras e foliculares da mãe, depositando mRNAs no oócito que estabelecem os eixos iniciais (<em>bicoid</em> e <em>nanos</em>).</li>
+</ul>
+</section>
+<section id="proteínas-reguladoras-controlam-o-desenvolvimento-2" class="slide level2 center">
+<h2>Proteínas reguladoras controlam o desenvolvimento</h2>
+<ul>
+<li><strong>Bicoid:</strong> fator de transcrição que ativa genes de segmentação anteriores e repressor traducional que inativa mRNAs posteriores no polo anterior (sua ausência gera embrião sem cabeça/tórax e com dois abdomens).</li>
+<li><strong>Nanos:</strong> proteína repressora traducional depositada no polo posterior do ovo.</li>
+</ul>
+</section>
+<section id="regulação-traducional-do-desenvolvimento-anteroposterior" class="slide level2 center">
+<h2>Regulação traducional do desenvolvimento anteroposterior</h2>
+<p><a href="../imgs/cap28.image37.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-43"><img data-src="../imgs/cap28.image37.jpg"></a></p>
+</section>
+<section id="genes-homeóticos" class="slide level2 center">
+<h2>Genes homeóticos</h2>
+<ul>
+<li>Frequentemente encontrados em aglomerados (<em>clusters</em>) colineares com o eixo corporal e altamente conservados entre os animais.</li>
+</ul>
+<p><a href="../imgs/cap28.image39.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-44"><img data-src="../imgs/cap28.image39.jpg"></a></p>
+</section>
+<section id="potencial-de-desenvolvimento-das-células-tronco" class="slide level2 center">
+<h2>Potencial de desenvolvimento das células-tronco</h2>
+<ul>
+<li>As células-tronco têm o potencial de se diferenciar em vários tecidos:
+<ul>
+<li><strong>Células totipotentes:</strong> capazes de se diferenciar em qualquer tipo celular, incluindo tecidos extraembrionários e um organismo completo.</li>
+<li><strong>Células pluripotentes:</strong> capazes de se diferenciar em qualquer uma das três camadas germinativas, mas não formam um organismo completo.</li>
+<li><strong>Células unipotentes:</strong> diferenciam-se em apenas um tipo de célula ou tecido.</li>
+</ul></li>
+</ul>
+</section>
+<section id="potencial-de-desenvolvimento-das-células-tronco-1" class="slide level2 center">
+<h2>Potencial de desenvolvimento das células-tronco</h2>
+<ul>
+<li><strong>Células-tronco embrionárias:</strong> células pluripotentes derivadas da massa celular interna do blastocisto.</li>
+<li><strong>Células-tronco adultas:</strong> potencial mais restrito em comparação com as embrionárias; consideradas <strong>multipotentes</strong> em seu nicho (ex.: células-tronco hematopoiéticas da medula óssea).</li>
+</ul>
+</section>
+<section id="potencial-de-desenvolvimento-das-células-tronco-2" class="slide level2 center">
+<h2>Potencial de desenvolvimento das células-tronco</h2>
+<p><a href="../imgs/cap28.image31.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-45"><img data-src="../imgs/cap28.image31.jpg"></a></p>
 
 
 </section>
@@ -671,7 +1285,7 @@
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -926,8 +1540,7 @@
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-          window.quartoDecorateExternalLinks = function (root) {
-         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -936,69 +1549,8 @@
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
-              if (!link.classList.contains('no-external-icon')) {
-              }
             }
           }
-          };
-          window.quartoDecorateExternalLinks(window.document);
-        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-        const hideOnEscAndFocusOut = {
-          name: 'hideOnEscAndFocusOut',
-          defaultValue: true,
-          fn(instance) {
-            const dismiss = () => {
-              // A show scheduled by the trigger delay would otherwise reopen it
-              instance.clearDelayTimeouts();
-              instance.hide();
-            };
-            const onKeyDown = (event) => {
-              if (event.key !== 'Escape') {
-                return;
-              }
-              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-              // except an open reveal.js slide menu, which Esc should close too.
-              // The menu handles keys only when its keyboard option is on.
-              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-                window.Reveal.getConfig().menu?.keyboard !== false;
-              if (!menuHandlesEsc) {
-                event.stopPropagation();
-              }
-              if (instance.popper.contains(window.document.activeElement)) {
-                // Disabled while refocusing so the focus trigger does not reopen it
-                instance.disable();
-                instance.reference.focus();
-                instance.enable();
-              }
-              dismiss();
-            };
-            const onFocusOut = (event) => {
-              const target = event.relatedTarget;
-              if (target && !instance.reference.contains(target) &&
-                  !instance.popper.contains(target)) {
-                dismiss();
-              }
-            };
-            // On the trigger too: a click trigger (code-annotations: select) has no
-            // blur handling. Attached for the instance's lifetime so leaving the
-            // trigger also cancels a show still pending on the trigger delay.
-            instance.reference.addEventListener('focusout', onFocusOut);
-            return {
-              onShow() {
-                window.document.addEventListener('keydown', onKeyDown, true);
-                instance.popper.addEventListener('focusout', onFocusOut);
-              },
-              onHide() {
-                window.document.removeEventListener('keydown', onKeyDown, true);
-                instance.popper.removeEventListener('focusout', onFocusOut);
-              },
-              onDestroy() {
-                instance.reference.removeEventListener('focusout', onFocusOut);
-              },
-            };
-          },
-        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -1012,7 +1564,6 @@
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
-            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;
@@ -1082,6 +1633,38 @@
         }
       });
       </script>
+    <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
     
 
 </body></html>
